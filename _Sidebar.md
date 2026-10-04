@@ -1,3 +1,3 @@
-## [Ir a Home](Home)
+## [Ir a Home](wiki)
 
 ##
