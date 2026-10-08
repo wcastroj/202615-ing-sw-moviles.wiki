@@ -8,7 +8,7 @@ Asignación de las tareas para cada uno de los Sprint de desarrollo.
 | HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |  | Sprint 1 | Alta | [Ir al detalle](HU02) |
 | HU03 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan |  | Sprint 2 | Alta | [Ir al detalle](HU03) |
 | HU04 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |  | Sprint 2 | Alta | [Ir al detalle](HU04) |
-| HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado |  | Sprint 2 | Media | [Ir al detalle](HU07) |
-| HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |  | Sprint 3 | Media | [Ir al detalle](HU08) |
-| HU09 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión |  | Sprint 3 | Baja | [Ir al detalle](HU09) |
-| HU15 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información |  | Sprint 3 | Baja | [Ir al detalle](HU15) |
+| HU05 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado |  | Sprint 2 | Media | [Ir al detalle](HU05) |
+| HU06 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo |  | Sprint 3 | Media | [Ir al detalle](HU06) |
+| HU07 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión |  | Sprint 3 | Baja | [Ir al detalle](HU07) |
+| HU08 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información |  | Sprint 3 | Baja | [Ir al detalle](HU08) |
