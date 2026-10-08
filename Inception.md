@@ -1,3 +1,7 @@
-## [Ir a Backlog](Backlog)
+## Backlog
 
-## [Ir a establecimiento de acuerdos](Contrato)
+[Ir a Backlog](Backlog)
+
+## Establecimiento de acuerdos
+
+[Ir a establecimiento de acuerdos](Contrato)
