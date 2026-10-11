@@ -5,7 +5,7 @@ Asignación de las tareas para cada uno de los Sprint de desarrollo.
 | Identificador          | Nombre | Resumen | Estimación | Sprint | Prioridad | Detalle |
 |------------------------|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-------------|-------------|-------------|
 | HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | 5 | Sprint 1 | Alta | [Ir al detalle](HU01) |
-| HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él |  | Sprint 1 | Alta | [Ir al detalle](HU02) |
+| HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | 8 | Sprint 1 | Alta | [Ir al detalle](HU02) |
 | HU03 | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | 5 | Sprint 2 | Alta | [Ir al detalle](HU03) |
 | HU04 | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |  | Sprint 2 | Alta | [Ir al detalle](HU04) |
 | HU05 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado |  | Sprint 2 | Media | [Ir al detalle](HU05) |
