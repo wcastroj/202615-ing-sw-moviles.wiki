@@ -9,3 +9,7 @@
 ## Reuniones de equipo
 
 [Ir a reuniones de equipo](Reuniones-de-equipo)
+
+## Prototipo digital del MVP
+
+[Ir a prototipo digital](Prototipo-digital)
