@@ -8,4 +8,4 @@
 
 ## Reuniones de equipo
 
-[Ir a reuniones de equipo](reuniones_de_equipo)
+[Ir a reuniones de equipo](Reuniones-de-equipo)
