@@ -4,3 +4,4 @@
 
 ## Semana 2
 
+[Bitacora_Trabajo_Desarrollo_Movil Semana 2.pdf](https://github.com/user-attachments/files/33471557/Bitacora_Trabajo_Desarrollo_Movil.Semana.2.pdf)
