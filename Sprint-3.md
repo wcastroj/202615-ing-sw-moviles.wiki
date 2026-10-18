@@ -1,20 +1,20 @@
-###Estrategia de pruebas
+### Estrategia de pruebas
 
 [Ir a Estrategia de pruebas](estrategia-pruebas)
 
-###Diseño arquitectónico del sistema
+### Diseño arquitectónico del sistema
 
 [Ir a Diseño arquitectónico del sistema](diseno-sistema-s2)
 
-###Reflexión de la estimación de la iteración 2
+### Reflexión de la estimación de la iteración 2
 
 [Ir a Reflexión de la estimación de la iteración 2](reflexion-sp2)
 
-###Velocidad iteración 1
+### Velocidad iteración 1
 
 [Ir a Velocidad iteración 1](velocidad-sp2)
 
-###Micro optimizaciones
+### Micro optimizaciones
 
 [Ir a Micro optimizaciones](optimizaciones-sp2)
 
