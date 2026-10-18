@@ -5,7 +5,7 @@
 
 - [Franja de Reunión del equipo](Franja-Reunion)
 
-- [Reglas de trabajo](reglas-trabajo)
+- [Reglas de trabajo](Reglas-de-trabajo)
 
 - [Reuniones de equipo](Reuniones-de-equipo)
 
