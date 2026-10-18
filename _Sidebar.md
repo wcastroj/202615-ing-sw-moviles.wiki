@@ -3,6 +3,10 @@
 ### [Ir a Inception](Inception)
 - [Ir a Backlog](Backlog)
 
+- [Ir a franja de Reunion del equipo](Franja-Reunion)
+
+- [Ir a reglas de trabajo](reglas-trabajo)
+
 - [Ir a establecimiento de acuerdos](Contrato)
 
 - [Ir a reuniones de equipo](Reuniones-de-equipo)
