@@ -8,7 +8,7 @@
 
 ## Reglas de trabajo del equipo
 
-[Ir a reglas de trabajos](reglas de trabajo)
+[Ir a reglas de trabajo](reglas-trabajo)
 
 ## Reuniones de equipo
 
