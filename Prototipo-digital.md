@@ -4,7 +4,7 @@ A continuación puede revisar la implementación del prototipo digital del MVP. 
 
 [Ir a Figma](https://www.figma.com/community/file/1691267756004979741)
 
-Es importante mencionar que, también se cuenta con una navegación de la aplicación para visualizar el flujo completo. Puede revisar esta implementación en [Navegación de la aplicación](https://www.figma.com/proto/gqgTRbKaxOIEDnUsPcybRV/Vivo-Sonika---M%C3%B3viles?node-id=6-275&p=f&t=XhPTOCvwzdcYoxBu-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A275)
+Es importante mencionar que, también se cuenta con una navegación de la aplicación para visualizar el flujo completo. Puede revisar esta implementación en [Navegación de la aplicación](https://www.figma.com/proto/TTdO17ceZsrEMa2dllrxlE/Vivo-Sonika---M%C3%B3viles--Community-?node-id=6-275&p=f&t=ASxEaqffzE98FXTR-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A275&show-proto-sidebar=1)
 
 ### Diseño final
 
