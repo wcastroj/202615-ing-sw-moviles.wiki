@@ -10,4 +10,8 @@ Es importante mencionar que, también se cuenta con una navegación de la aplica
 
 La siguiente imagen muestra todas las pantallas implementadas (es decir, las mismas pantallas expuestas en Figma) en el caso de no contar con acceso o cuenta de Figma.
 
-<img width="auto" height="auto" alt="imagen" src="https://github.com/user-attachments/assets/bda4294b-b410-4e10-b2c3-6e97891b2886" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/8c25e598-7419-4a56-871d-57293dc973f5" />
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/b753da76-08f0-460a-b2a6-9a4520d6ca95" />
+
+
