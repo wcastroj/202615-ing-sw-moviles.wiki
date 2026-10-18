@@ -2,7 +2,7 @@ Tareas asociadas a cada historia.
 Estimación de los PHU.
 Asignación de las tareas para cada uno de los Sprint de desarrollo.
 
-| Identificador          | Nombre | Resumen | Estimación | Sprint | Prioridad | Detalle |
+| Identificador          | Nombre | Resumen | Estimación(puntos HU) | Sprint | Prioridad | Detalle |
 |------------------------|----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-------------|-------------|-------------|
 | HU01 | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | 5 | Sprint 1 | Alta | [Ir al detalle](HU01) |
 | HU02 | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | 8 | Sprint 1 | Alta | [Ir al detalle](HU02) |
