@@ -2,9 +2,13 @@
 
 [Ir a Backlog](Backlog)
 
-## Establecimiento de acuerdos
+## Franja de Reunion del equipo
 
-[Ir a establecimiento de acuerdos](Contrato)
+[Ir a franja de Reunion del equipo](Franja-Reunion)
+
+## Reglas de trabajo del equipo
+
+[Ir a reglas de trabajos](reglas de trabajo)
 
 ## Reuniones de equipo
 
