@@ -2,8 +2,11 @@
 
 ### [Ir a Inception](Inception)
 -[Ir a Backlog](Backlog)
+
 -[Ir a establecimiento de acuerdos](Contrato)
+
 -[Ir a reuniones de equipo](Reuniones-de-equipo)
+
 -[Ir a prototipo digital](Prototipo-digital)
 
 
