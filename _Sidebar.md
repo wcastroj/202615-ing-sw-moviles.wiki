@@ -1,13 +1,13 @@
 ## [Ir a Home](wiki)
 
 ### [Ir a Inception](Inception)
-[Ir a Backlog](Backlog)
+- [Ir a Backlog](Backlog)
 
-[Ir a establecimiento de acuerdos](Contrato)
+- [Ir a establecimiento de acuerdos](Contrato)
 
-[Ir a reuniones de equipo](Reuniones-de-equipo)
+- [Ir a reuniones de equipo](Reuniones-de-equipo)
 
-[Ir a prototipo digital](Prototipo-digital)
+- [Ir a prototipo digital](Prototipo-digital)
 
 
 ### [Ir a Sprint 1](Sprint-1)
