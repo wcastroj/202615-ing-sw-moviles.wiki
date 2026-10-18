@@ -7,8 +7,6 @@
 
 - [Reglas de trabajo](reglas-trabajo)
 
-- [Establecimiento de acuerdos](Contrato)
-
 - [Reuniones de equipo](Reuniones-de-equipo)
 
 - [Prototipo digital](Prototipo-digital)
