@@ -14,6 +14,38 @@
 
 ### [Sprint 1](Sprint-1)
 
+- [Estrategia de pruebas](estrategia-pruebas)
+
+- [Diseño arquitectónico del sistema] (diseno-sistema)
+
 ### [Sprint 2](Sprint-2)
 
+- [Estrategia de pruebas](estrategia-pruebas)
+
+- [Diseño arquitectónico del sistema] (diseno-sistema-s2)
+
+- [ Reflexión de la estimación de la iteración 1] (reflexion-sp1)
+
+- [ Velocidad iteración 1] (velocidad-sp1)
+
+- [ Micro optimizaciones] (optimizaciones-sp1)
+
+- [Perfilamiento de la app] (reporte)
+
 ### [Sprint 3](Sprint-3)
+- [Estrategia de pruebas](estrategia-pruebas)
+
+- [Diseño arquitectónico del sistema] (diseno-sistema-s2)
+
+- [ Reflexión de la estimación de la iteración 2] (reflexion-sp2)
+
+- [ Velocidad iteración 1] (velocidad-sp2)
+
+- [ Micro optimizaciones] (optimizaciones-sp2)
+
+- [Perfilamiento de la app] (reporte)
+
+- [Buenas prácticas] (buenas-practicas)
+
+- [Reporte análisis de accesibilidad](reporte-accesibilidad)
+
