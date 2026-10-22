@@ -20,7 +20,7 @@
 
 - [Reuniones de equipo sprint1](Reuniones-de-equipo-sp1)
 
-- [Retrospectiva Inception](reto-inception)
+- [Retrospectiva Inception](retrospectiva-inception)
 
 ### [Sprint 2](Sprint-2)
 
