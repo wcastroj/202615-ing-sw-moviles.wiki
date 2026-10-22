@@ -18,7 +18,7 @@
 
 - [Diseño arquitectónico del sistema](diseno-sistema)
 
-- [Reuniones de equipo sp1](Reuniones-de-equipo-sp1)
+- [Reuniones de equipo sprint1](Reuniones-de-equipo-sp1)
 
 - [Retrospectiva Inception](reto-inception)
 
