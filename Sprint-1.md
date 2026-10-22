@@ -5,3 +5,11 @@
 ### Diseño arquitectónico del sistema
 
 [ Ir a Diseño arquitectónico del sistema](diseno-sistema)
+
+### Reuniones de equipo 
+
+[ Ir a Reuniones de equipo sp1](Reuniones-de-equipo-sp1)
+
+### Retrospectiva Inception
+
+[ Ir a Retrospectiva Inception](reto-inception)
