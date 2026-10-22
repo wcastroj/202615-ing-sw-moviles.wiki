@@ -17,3 +17,7 @@
 ## Prototipo digital del MVP
 
 [Ir a prototipo digital](Prototipo-digital)
+
+## Retrospectiva
+
+[Ir a retrospectiva](Retrospectiva-Inception)
