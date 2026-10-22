@@ -8,7 +8,7 @@
 
 ### Reuniones de equipo 
 
-[ Ir a Reuniones de equipo sp1](Reuniones-de-equipo-sp1)
+[ Ir a Reuniones de equipo sprint 1](Reuniones-de-equipo-sp1)
 
 ### Retrospectiva Inception
 
