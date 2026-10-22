@@ -12,4 +12,4 @@
 
 ### Retrospectiva Inception
 
-[ Ir a Retrospectiva Inception](reto-inception)
+[ Ir a Retrospectiva Inception](retrospectiva-inception)
