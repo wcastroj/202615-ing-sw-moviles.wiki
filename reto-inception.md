@@ -1,4 +1,4 @@
-<img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/783d22bc-4b75-41ce-9bd9-00488ebad14a" />
+<img width="1200" height="450" alt="image" src="https://github.com/user-attachments/assets/783d22bc-4b75-41ce-9bd9-00488ebad14a" />
 
 Retrospectiva:
 
