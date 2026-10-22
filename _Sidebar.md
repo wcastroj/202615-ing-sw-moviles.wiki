@@ -18,6 +18,10 @@
 
 - [Diseño arquitectónico del sistema](diseno-sistema)
 
+- [Reuniones de equipo sp1](Reuniones-de-equipo-sp1)
+
+- [Retrospectiva Inception](reto-inception)
+
 ### [Sprint 2](Sprint-2)
 
 - [Estrategia de pruebas](estrategia-pruebas)
