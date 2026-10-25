@@ -1,6 +1,6 @@
 # Retrospectiva
 
-## Estrategia:
+## Estrategia
 
 Para nuestra retrospectiva del Inception hicimos una reunión sincrónica en equipo utilizando Miro y una plantilla de la estrategia de Estrella de mar vista en cursos anteriores de la maestría. Este ejercicio nos permitió consolidar compromisos y accionables tangibles, además de exponer nuestros puntos de dolor. A continuación se muestra el resultado del tablero en Miro.
 
@@ -8,7 +8,7 @@ Para nuestra retrospectiva del Inception hicimos una reunión sincrónica en equ
 
 ---
 
-## Compromisos y accionables:
+## Compromisos y accionables
 
 Durante la iteración Inception nos mostramos como un equipo organizado, comprometido y solidario, según lo que identificamos en nuestra retrospectiva Estrella de Mar en Miro. Entre lo que queremos seguir haciendo destacamos reunirnos al inicio de la semana para desglosar las actividades según los criterios de evaluación, dividir con claridad los frentes de trabajo y mantener el rigor y el orden en nuestras entregas. También queremos seguir fomentando la participación activa, reconociendo las opiniones y propuestas de cada uno, y conservar el compromiso, el apoyo y la responsabilidad con las tareas asignadas, cubriéndonos entre todos cuando ha sido necesario. Además, reconocimos que el uso colaborativo de la IA generativa nos ha funcionado bien y que podemos seguir madurándolo. 
 
