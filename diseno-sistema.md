@@ -2,6 +2,11 @@
 
 Aquí se consolidan los diferentes modelos de arquitectura empleados para el Sprint 1.
 
+## Diagrama de contexto
+<img width="auto" height="auto" alt="Modelo de contexto HU01-HU02" src="https://github.com/user-attachments/assets/615cf584-e4df-46a9-beac-6c00fc27924e" />
+
+---
+
 ## Diagrama de clases
 ### Login
 <img width="auto" height="auto" alt="Diagrama de componentes Login" src="https://github.com/user-attachments/assets/56a66b1e-0834-46dc-9616-12859fabfc5d" />
@@ -11,3 +16,11 @@ Aquí se consolidan los diferentes modelos de arquitectura empleados para el Spr
 
 ### HU02
 <img width="auto" height="auto" alt="Diagrama de componentes HU02" src="https://github.com/user-attachments/assets/74e2b767-ec55-44c9-b9b0-fdf784035efc" />
+
+---
+
+## Diagrama GUI
+<img width="auto" height="auto" alt="Modelo GUI HU01-HU02" src="https://github.com/user-attachments/assets/e0ee62fd-76be-4ff4-ae2e-60e746a56846" />
+
+
+
