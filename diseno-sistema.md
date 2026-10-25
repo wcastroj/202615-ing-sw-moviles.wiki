@@ -22,5 +22,14 @@ Aquí se consolidan los diferentes modelos de arquitectura empleados para el Spr
 ## Diagrama GUI
 <img width="auto" height="auto" alt="Modelo GUI HU01-HU02" src="https://github.com/user-attachments/assets/e0ee62fd-76be-4ff4-ae2e-60e746a56846" />
 
+## Diagrama de componentes
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/b5735e29-0ae5-47ff-9168-c6f17fcd3eac" />
+
+## Diagrama de paquetes
+<img width="auto
+" height="auto" alt="image" src="https://github.com/user-attachments/assets/73c5bfb7-d4d1-4850-b3ff-fede306fe1a4" />
+
+
+
 
 
