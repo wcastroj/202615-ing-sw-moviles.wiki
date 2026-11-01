@@ -8,8 +8,11 @@ En el siguiente link podrá descargar el inventario de la estrategia de pruebas 
 
 ## Scripts / Casos de prueba en Espresso implementados
 [Script Album Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/AlbumRepositoryTest.kt)
+
 [Script Albume Detail](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/AlbumDetailRepositoryTest.kt)  
+
 [Script Album Detail E2E](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/androidTest/java/com/example/vinyls_application/e2e/AlbumDetailE2ETest.kt)
+
 [Script Album E2E](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/androidTest/java/com/example/vinyls_application/e2e/AlbumListTest.kt)
 
 
