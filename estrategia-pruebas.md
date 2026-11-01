@@ -24,5 +24,6 @@ Aquí deben ir los links de los posibles issues que encontremos.
 ## Resultados de ejecución de pruebas
 
 Aquí toca subir un screenshot con el resultado del action de pruebas unitarias y de integración.
-Aquí toca subir reporte de E2E
+Resultados de pruebas E2E en Android 13 con Api33:  [Resultados](https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgC_SI9YjGwHQqzj0bEozA4BAXACsDjRCXtIegufQVz5I24?e=3q299K)
+Resultados de pruebas E2E en Android 13 con api33
 Aquí toca subir video de manuales
