@@ -7,7 +7,14 @@ En el siguiente link podrá descargar el inventario de la estrategia de pruebas 
 [Estrategia de Pruebas para Sprint 1 (HU01-HU02).pdf](https://github.com/user-attachments/files/33938904/Estrategia.de.Pruebas.para.Sprint.1.HU01-HU02.pdf)
 
 ## Scripts / Casos de prueba en Espresso implementados
+
+[Script Album Unitarias](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/network/AlbumParserTest.kt)
+
+[Script Album Detail Unitarias](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/network/AlbumDetailParserTest.kt)
+
 [Script Album Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/AlbumRepositoryTest.kt)
+
+[Script Album Integracion Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/AlbumDetailRepositoryTest.kt)
 
 [Script Album Detail](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/AlbumDetailRepositoryTest.kt)  
 
