@@ -20,7 +20,8 @@ Presentación (View → ViewModel) → Capa de datos (Repository → Service Ada
 Las tres capas usan las clases del diagrama de Modelos, y ninguna capa conoce a la que está por encima. 
 
  
-Presentación: 
+### Presentación: 
+
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/f0178fb4-bb02-475c-a361-2cebd2023e25" />
 
  
@@ -34,7 +35,7 @@ Los ViewModels no llaman a la API directamente: obtienen y envían datos solo a 
 
  
 
-Capa de datos: Repository y Service Adapter 
+###Capa de datos: Repository y Service Adapter 
 <img width="auto" height="auto" alt="Diagrama en blanco (3)" src="https://github.com/user-attachments/assets/ee77c09a-2543-4a48-ba2e-8bebb61092e8" />
 
  
@@ -44,8 +45,9 @@ Repository: los repositorios son la única fuente de datos para los ViewModels
 
 Service Adapter: NetworkServiceAdapter es la única clase que se comunica con la API. Conoce la URL base, hace las peticiones HTTP y convierte las respuestas JSON en objetos del diagrama de Modelos. Es un Singleton, para que toda la app comparta una sola cola de peticiones.  
 
-Modelos: 
+### Modelos: 
 
+<img width="1298" height="654" alt="image" src="https://github.com/user-attachments/assets/9df4a938-61c6-412b-99db-582071865a20" />
 
 
 ---
