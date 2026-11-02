@@ -27,3 +27,9 @@ Aquí toca subir un screenshot con el resultado del action de pruebas unitarias 
 Resultados de pruebas E2E en Android 13 con Api33:  [Resultados](https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgC_SI9YjGwHQqzj0bEozA4BAXACsDjRCXtIegufQVz5I24?e=3q299K)
 Resultados de pruebas E2E en Android 13 con api33
 Aquí toca subir video de manuales
+
+Resultado de pruebas manuales
+
+A continuación puede ver las grabaciones de las pruebas manuales sobre un dispositivo Xiaomi versión Android 15
+
+[Ir a las grabaciones](https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgDMIsGpJlH8S79PSx4_Fu2HAWsjsOqfP8HANSshVoHY_z0?e=ttDz4C)
