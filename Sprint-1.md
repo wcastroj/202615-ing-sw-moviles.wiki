@@ -6,6 +6,9 @@ Para este Sprint abordamos las siguientes historias de usuario enfocadas en el u
 
 Partiendo de este alcance, a continuación se muestran los artefactos implementados para esta iteración en detalle.
 
+> [!TIP]
+> Para ver la APK de esta versión, puede dirigirse al [release](/wcastroj/202615-ing-sw-moviles/releases/tag/1.0.0) y descargar el archivo `base.apk`.
+
 ### Estrategia de pruebas
 
 [Ir a Estrategia de pruebas](estrategia-pruebas)
