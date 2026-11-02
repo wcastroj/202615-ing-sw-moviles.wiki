@@ -8,14 +8,42 @@ Aquí se consolidan los diferentes modelos de arquitectura empleados para el Spr
 ---
 
 ## Diagrama de clases
-### Login
-<img width="auto" height="auto" alt="Diagrama de componentes Login" src="https://github.com/user-attachments/assets/56a66b1e-0834-46dc-9616-12859fabfc5d" />
+Diagrama de clases 
+La aplicación sigue el patrón MVVM, complementado con los patrones Repository y Service Adapter. Para facilitar la lectura, el modelo de clases se divide en tres diagramas, uno por capa: Presentación, Capa de datos y Modelos. 
 
-### HU01
-<img width="auto" height="auto" alt="Diagrama de componentes HU01" src="https://github.com/user-attachments/assets/3ea12e99-bea9-4aee-bf13-de075f8af439" />
+Los tres diagramas forman un único modelo 
 
-### HU02
-<img width="auto" height="auto" alt="Diagrama de componentes HU02" src="https://github.com/user-attachments/assets/74e2b767-ec55-44c9-b9b0-fdf784035efc" />
+Las dependencias van siempre en un solo sentido: 
+
+Presentación (View → ViewModel) → Capa de datos (Repository → Service Adapter) → API REST 
+
+Las tres capas usan las clases del diagrama de Modelos, y ninguna capa conoce a la que está por encima. 
+
+ 
+Presentación: 
+ 
+Este diagrama corresponde a la View y al ViewModel de MVVM. Cada pantalla de la app es un Fragment («view») con su propio ViewModel («viewmodel»). 
+
+El Fragment observa los LiveData que expone el ViewModel y se actualiza cuando cambian. También le pasa las acciones del usuario, como cargar datos o guardar un formulario. 
+
+El ViewModel no tiene ninguna referencia al Fragment. Por eso su estado sobrevive a cambios de configuración, como la rotación del dispositivo. 
+
+Los ViewModels no llaman a la API directamente: obtienen y envían datos solo a través de un Repository del diagrama de Capa de datos. 
+
+ 
+
+Capa de datos: Repository y Service Adapter 
+
+ 
+Este diagrama muestra cómo la app obtiene y envía información a la API REST. 
+
+Repository: los repositorios son la única fuente de datos para los ViewModels
+
+Service Adapter: NetworkServiceAdapter es la única clase que se comunica con la API. Conoce la URL base, hace las peticiones HTTP y convierte las respuestas JSON en objetos del diagrama de Modelos. Es un Singleton, para que toda la app comparta una sola cola de peticiones.  
+
+Modelos: 
+
+
 
 ---
 
