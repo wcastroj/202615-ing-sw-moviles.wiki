@@ -35,7 +35,7 @@ Los ViewModels no llaman a la API directamente: obtienen y envían datos solo a 
 
  
 
-###Capa de datos: Repository y Service Adapter 
+### Capa de datos: Repository y Service Adapter 
 <img width="auto" height="auto" alt="Diagrama en blanco (3)" src="https://github.com/user-attachments/assets/ee77c09a-2543-4a48-ba2e-8bebb61092e8" />
 
  
