@@ -56,7 +56,8 @@ Service Adapter: NetworkServiceAdapter es la única clase que se comunica co
 <img width="auto" height="auto" alt="Modelo GUI HU01-HU02" src="https://github.com/user-attachments/assets/e0ee62fd-76be-4ff4-ae2e-60e746a56846" />
 
 ## Diagrama de componentes
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/b5735e29-0ae5-47ff-9168-c6f17fcd3eac" />
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/a63ccb53-72cc-4b40-9683-3b12d3053bef" />
 
 ## Diagrama de paquetes
 <img width="auto
