@@ -43,11 +43,11 @@ Las pruebas unitarias y de integración se ejecutan automáticamente en GitHub A
 
 Las pruebas E2E de interfaz (PE-004, PE-005 y PE-006 de la HU02) se implementaron con Espresso y se ejecutaron con la tarea de Gradle connectedDebugAndroidTest. Para verificar la compatibilidad, se corrieron en dos emuladores: Android 13 (API 33) y Android 15 (API 35). Las pruebas usan un servidor simulado (MockWebServer), por lo que sus resultados no dependen del estado ni de los datos del backend. A continuación se encuentran los reportes generados por Gradle para cada dispositivo:
 
-Reporte E2E – Pixel 6, Android 13 (API 33) (android13-api33)[https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgC_SI9YjGwHQqzj0bEozA4BAXACsDjRCXtIegufQVz5I24?e=GZthvQ]
+Reporte E2E – Pixel 6, Android 13 (API 33) [android13_api33](https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgC_SI9YjGwHQqzj0bEozA4BAXACsDjRCXtIegufQVz5I24?e=GZthvQ)
 
-Reporte E2E – Pixel 8, Android 15 (API 35) (android15-api35)[https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgBOpCcK8eznTKn0ZE9E8wCWAUK7NzZjLO1SmAdbVTEWZg4?e=oD8VtU]
+Reporte E2E – Pixel 8, Android 15 (API 35) [android15_api35](https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgBOpCcK8eznTKn0ZE9E8wCWAUK7NzZjLO1SmAdbVTEWZg4?e=oD8VtU)
 
-Reporte E2E – Nexus 6, Android 5.0 (API 21) (android5-api21)[https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgD0Dp5FyqzDSKzc9fxkiHzMAfFhqBMiZje5NRcs1iZs2f0?e=CadpUu]
+Reporte E2E – Nexus 6, Android 5.0 (API 21) [android5_api21](https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgD0Dp5FyqzDSKzc9fxkiHzMAfFhqBMiZje5NRcs1iZs2f0?e=CadpUu)
 
 En el siguiente enlace se encuentra el video de las pruebas manuales, con los casos ejecutados, sus resultados y la evidencia correspondiente:
 
