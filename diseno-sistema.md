@@ -21,6 +21,8 @@ Las tres capas usan las clases del diagrama de Modelos, y ninguna capa conoce a 
 
  
 Presentación: 
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/f0178fb4-bb02-475c-a361-2cebd2023e25" />
+
  
 Este diagrama corresponde a la View y al ViewModel de MVVM. Cada pantalla de la app es un Fragment («view») con su propio ViewModel («viewmodel»). 
 
