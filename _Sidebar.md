@@ -34,6 +34,8 @@
 
 - [ Micro optimizaciones](optimizaciones-sp1)
 
+- [ Reuniones de equipo Sprint 2](reuniones-sprint2)
+
 - [Perfilamiento de la app](reporte)
 
 ### [Sprint 3](Sprint-3)
