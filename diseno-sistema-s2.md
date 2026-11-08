@@ -57,7 +57,8 @@ Service Adapter: NetworkServiceAdapter es la única clase que se comunica co
 
 ## Diagrama de componentes
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/a63ccb53-72cc-4b40-9683-3b12d3053bef" />
+<img width="auto" height="auto" alt="Captura de pantalla 2026-11-08 153421" src="https://github.com/user-attachments/assets/99d4b25f-beb8-4c8c-914f-b5a544b272f7" />
+
 
 ## Diagrama de paquetes
 <img width="auto
