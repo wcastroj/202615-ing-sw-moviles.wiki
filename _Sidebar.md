@@ -36,6 +36,8 @@
 
 - [ Reuniones de equipo Sprint 2](reuniones-sprint2)
 
+- [ Retrospectiva Sprint 1](Retrospectiva-Sprint1)
+
 - [Perfilamiento de la app](reporte)
 
 ### [Sprint 3](Sprint-3)
