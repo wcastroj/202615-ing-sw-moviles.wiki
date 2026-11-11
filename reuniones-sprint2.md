@@ -4,4 +4,4 @@
 
 ## Semana 6
 
-[Bitacora_Trabajo_Desarrollo_Movil Semana 6.pdf]()
+[Bitacora_Trabajo_Desarrollo_Movil Semana 6.pdf](https://github.com/user-attachments/files/34719159/bitacora_desarrollo_apps_moviles_semana6.pdf)
