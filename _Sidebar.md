@@ -24,7 +24,7 @@
 
 ### [Sprint 2](Sprint-2)
 
-- [Estrategia de pruebas](estrategia-pruebas)
+- [Estrategia de pruebas](estrategia-pruebas-2)
 
 - [Diseño arquitectónico del sistema](diseno-sistema-s2)
 
