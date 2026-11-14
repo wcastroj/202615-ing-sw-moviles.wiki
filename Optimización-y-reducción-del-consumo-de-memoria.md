@@ -272,10 +272,13 @@ La comparación de la rama `feature/optimizacion-memoria-v2` con
 * **Causa técnica:** Esta disminución proviene principalmente de la **memoria nativa**, la cual pasó de **45,0 MB a 35,5 MB**. Al ser la vista con mayor densidad de imágenes simultáneas (portadas de discos en formato de cuadrícula), la implementación del formato de decodificación adaptable `PREFER_RGB_565` y la limpieza de caché en `onTrimMemory` optimizaron drásticamente el espacio reservado para los Bitmaps.
 * **Evidencia visual:** 
 
-V1-1:
+**V1-1:**
+
 <img width="auto" height="auto" alt="V1-1" src="https://github.com/user-attachments/assets/e1ec06a1-ec5d-4ebb-8640-b83d938eefad" /> 
 
-V2-1:
+
+**V2-1:**
+
 <img width="auto" height="auto" alt="V2-1" src="https://github.com/user-attachments/assets/25e308c8-dafa-4d6a-890a-45c889714483" />
 
 
@@ -287,10 +290,13 @@ V2-1:
 * **Causa técnica:** Aunque es un flujo más acotado, la reutilización de widgets de comentarios y la correcta liberación de referencias del formulario impidieron acumulaciones innecesarias de objetos en el heap durante la inserción de valoraciones.
 * **Evidencia visual:** 
 
-V1-5:
+**V1-5:**
+
 <img width="auto" height="auto" alt="V1-5" src="https://github.com/user-attachments/assets/1381d818-044f-468c-9100-01e1598dd74f" />
 
-V2-5:
+
+**V2-5:**
+
 <img width="auto" height="auto" alt="V2-5" src="https://github.com/user-attachments/assets/8d1f0e40-58d5-412f-b7c8-8e9c852cad22" />
 
   * La captura **`V1-5.jpg`** muestra el estado base de la pantalla de comentarios con **74,8 MB**.
@@ -307,6 +313,7 @@ El análisis de las instantáneas de memoria (*Heap Dumps*) ejecutadas mediante 
 **V1-7:**
 
 <img width="auto" height="auto" alt="V1-7" src="https://github.com/user-attachments/assets/001cc4ad-7436-453e-a4aa-4c1cb7c78fe7" />
+
 
 **V2-7:**
 
