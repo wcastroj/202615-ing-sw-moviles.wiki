@@ -307,8 +307,8 @@ El análisis de las instantáneas de memoria (*Heap Dumps*) ejecutadas mediante 
 V1-7:
 <img width="auto" height="auto" alt="V1-7" src="https://github.com/user-attachments/assets/001cc4ad-7436-453e-a4aa-4c1cb7c78fe7" />
 
-V2-7:
-<img width="2880" height="1800" alt="V2-7" src="https://github.com/user-attachments/assets/c5e68911-1dc3-4722-b34f-1905627590b2" />
+*V2-7:*
+<img width="auto" height="auto" alt="V2-7" src="https://github.com/user-attachments/assets/c5e68911-1dc3-4722-b34f-1905627590b2" />
 
 
   * **`V1-7.jpg`** (Heap Dump versión anterior): Muestra una mayor retención de objetos y tamaños nativos distribuidos en memoria.
