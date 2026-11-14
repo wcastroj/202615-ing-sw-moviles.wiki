@@ -304,10 +304,12 @@ El análisis de las instantáneas de memoria (*Heap Dumps*) ejecutadas mediante 
 * **Gestión de Recursos Huérfanos:** La diferencia radica en la liberación proactiva de objetos. En la versión anterior se acumulaban hasta **19,37 MB** distribuidos en `Bitmaps` sin referencias activas pendientes de recolección, mientras que la nueva implementación purga los recursos de manera inmediata al reciclar celdas de adaptadores y cambiar de fragmentos.
 * **Evidencia visual:**
 
-V1-7:
+**V1-7:**
+
 <img width="auto" height="auto" alt="V1-7" src="https://github.com/user-attachments/assets/001cc4ad-7436-453e-a4aa-4c1cb7c78fe7" />
 
-*V2-7:*
+**V2-7:**
+
 <img width="auto" height="auto" alt="V2-7" src="https://github.com/user-attachments/assets/c5e68911-1dc3-4722-b34f-1905627590b2" />
 
 
