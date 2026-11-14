@@ -243,75 +243,27 @@ adicionales sin modificar el resultado funcional esperado.
 La comparación de la rama `feature/optimizacion-memoria-v2` con
 `origin/develop` identificó los siguientes archivos:
 
-  ---------------------------------------------------------------------------------------
-  Estado                  Archivo                                 Propósito principal
-  ----------------------- --------------------------------------- -----------------------
-  Modificado              `app/build.gradle`                      Incorporación de
-                                                                  LeakCanary y
-                                                                  configuración de
-                                                                  optimización para
-                                                                  release.
+ | Estado | Archivo | Propósito principal |
+|---|---|---|
+| Modificado | `app/build.gradle` | Incorporación de LeakCanary y configuración de optimización para release. |
+| Modificado | `app/proguard-rules.pro` | Reglas de conservación para clases y miembros requeridos en ejecución. |
+| Modificado | `adapters/BindingAdapters.kt` | Ajustes en la carga de imágenes con Glide. |
+| Modificado | `network/NetworkServiceAdapter.kt` | Uso de `applicationContext` y limpieza de caché de Volley. |
+| Modificado | `ui/AlbumDetailFragment.kt` | Gestión de memoria y optimización de recorridos. |
+| Modificado | `ui/AlbumFragment.kt` | Gestión de memoria y optimización de recorridos. |
+| Modificado | `ui/MainActivity.kt` | Atención a notificaciones de presión de memoria. |
+| Modificado | `ui/PerformerFragment.kt` | Gestión de memoria y construcción eficiente de colecciones. |
+| Modificado | `ui/adapters/RelatedAlbumsAdapter.kt` | Migración a `ListAdapter` y `DiffUtil`. |
+| Modificado | `ui/widgets/CatalogCardWidget.kt` | Optimización y liberación de imágenes. |
+| Modificado | `ui/widgets/CatalogListWidget.kt` | Actualización diferencial y reciclaje de tarjetas. |
+| Modificado | `ui/widgets/CommentsListWidget.kt` | Reutilización de tarjetas de comentarios. |
+| Modificado | `ui/widgets/DetailCardWidget.kt` | Limpieza explícita de imágenes. |
+| Modificado | `ui/widgets/SummaryListWidget.kt` | Reutilización de vistas dinámicas. |
+| Agregado | `utils/MemoryUtils.kt` | Consulta del estado de memoria y selección del formato de bitmap. |
+| Modificado | `ui/widgets/CatalogListWidgetTest.kt` | Ajustes de sincronización para pruebas con `ListAdapter` y Robolectric. |
 
-  Modificado              `app/proguard-rules.pro`                Reglas de conservación
-                                                                  para clases y miembros
-                                                                  requeridos en
-                                                                  ejecución.
+------------------------------------------------------------------------
 
-  Modificado              `adapters/BindingAdapters.kt`           Ajustes en la carga de
-                                                                  imágenes con Glide.
-
-  Modificado              `network/NetworkServiceAdapter.kt`      Uso de
-                                                                  `applicationContext` y
-                                                                  limpieza de caché de
-                                                                  Volley.
-
-  Modificado              `ui/AlbumDetailFragment.kt`             Gestión de memoria y
-                                                                  optimización de
-                                                                  recorridos.
-
-  Modificado              `ui/AlbumFragment.kt`                   Gestión de memoria y
-                                                                  optimización de
-                                                                  recorridos.
-
-  Modificado              `ui/MainActivity.kt`                    Atención a
-                                                                  notificaciones de
-                                                                  presión de memoria.
-
-  Modificado              `ui/PerformerFragment.kt`               Gestión de memoria y
-                                                                  construcción eficiente
-                                                                  de colecciones.
-
-  Modificado              `ui/adapters/RelatedAlbumsAdapter.kt`   Migración a
-                                                                  `ListAdapter` y
-                                                                  `DiffUtil`.
-
-  Modificado              `ui/widgets/CatalogCardWidget.kt`       Optimización y
-                                                                  liberación de imágenes.
-
-  Modificado              `ui/widgets/CatalogListWidget.kt`       Actualización
-                                                                  diferencial y reciclaje
-                                                                  de tarjetas.
-
-  Modificado              `ui/widgets/CommentsListWidget.kt`      Reutilización de
-                                                                  tarjetas de
-                                                                  comentarios.
-
-  Modificado              `ui/widgets/DetailCardWidget.kt`        Limpieza explícita de
-                                                                  imágenes.
-
-  Modificado              `ui/widgets/SummaryListWidget.kt`       Reutilización de vistas
-                                                                  dinámicas.
-
-  Agregado                `utils/MemoryUtils.kt`                  Consulta del estado de
-                                                                  memoria y selección del
-                                                                  formato de bitmap.
-
-  Modificado              `ui/widgets/CatalogListWidgetTest.kt`   Ajustes de
-                                                                  sincronización para
-                                                                  pruebas con
-                                                                  `ListAdapter` y
-                                                                  Robolectric.
-  ---------------------------------------------------------------------------------------
 
 ## 6. Conclusiones
 
