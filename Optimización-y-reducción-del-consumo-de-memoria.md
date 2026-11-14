@@ -256,8 +256,33 @@ La comparación de la rama `feature/optimizacion-memoria-v2` con
 
 ------------------------------------------------------------------------
 
+## 6. Evidencia de algunos resultados
 
-## 6. Conclusiones
+### 6.1. Comparativa de Consumo de Memoria en los Flujos Optimizados
+
+| Flujo / Historia de Usuario | Versión Anterior (Antes) | Versión Optimizada (Después) | Diferencia | Reducción (%) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Catálogo de Álbumes (HU01)** | 93,9 MB | 84,0 MB | −9,9 MB | −10,5 % |
+| **Comentar Álbum (HU07)** | 74,8 MB | 72,4 MB | −2,4 MB | −3,2 % |
+
+## 6.3. Análisis Detallado de Resultados
+
+#### A. Catálogo de Álbumes (HU01)
+* **Comportamiento:** Presenta la mejora más significativa de toda la aplicación, reduciendo su consumo total en **9,9 MB (−10,5 %)**.
+* **Causa técnica:** Esta disminución proviene principalmente de la **memoria nativa**, la cual pasó de **45,0 MB a 35,5 MB**. Al ser la vista con mayor densidad de imágenes simultáneas (portadas de discos en formato de cuadrícula), la implementación del formato de decodificación adaptable `PREFER_RGB_565` y la limpieza de caché en `onTrimMemory` optimizaron drásticamente el espacio reservado para los Bitmaps.
+* **Evidencia visual:** 
+
+| 
+<img width="auto" height="auto" alt="V1-1" src="https://github.com/user-attachments/assets/e1ec06a1-ec5d-4ebb-8640-b83d938eefad" /> | |
+<img width="2880" height="1800" alt="V2-1" src="https://github.com/user-attachments/assets/25e308c8-dafa-4d6a-890a-45c889714483" /> |
+
+
+  * En la captura **`V1-1.jpg`** (versión inicial), el consumo total en el catálogo alcanza los **93,9 MB** (con 45,0 MB en memoria nativa).
+  * En la captura **`V2-1.jpg`** (versión optimizada), el consumo desciende a **84,0 MB** (con 35,5 MB en memoria nativa).
+
+
+
+## 7. Conclusiones
 
 La iteración permitió implementar un conjunto de mejoras enfocadas en la
 gestión de memoria y recursos de Vinyls Android App. Las acciones
