@@ -34,6 +34,8 @@
 
 - [ Micro optimizaciones](optimizaciones-sp1)
 
+- [ Optimización del consumo de memoria](Optimización-y-reducción-del-consumo-de-memoria)
+
 - [ Reuniones de equipo Sprint 2](reuniones-sprint2)
 
 - [ Retrospectiva Sprint 1](Retrospectiva-Sprint1)
