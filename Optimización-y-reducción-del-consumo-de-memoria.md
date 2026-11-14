@@ -1,7 +1,3 @@
-# Reporte técnico: Optimización de memoria y gestión de recursos
-
-------------------------------------------------------------------------
-
 ## 1. Resumen ejecutivo
 
 Durante la segunda iteración se implementaron mejoras orientadas a
