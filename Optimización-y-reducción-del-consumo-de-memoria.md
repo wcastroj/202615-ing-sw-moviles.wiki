@@ -265,21 +265,54 @@ La comparación de la rama `feature/optimizacion-memoria-v2` con
 | **Catálogo de Álbumes (HU01)** | 93,9 MB | 84,0 MB | −9,9 MB | −10,5 % |
 | **Comentar Álbum (HU07)** | 74,8 MB | 72,4 MB | −2,4 MB | −3,2 % |
 
-## 6.3. Análisis Detallado de Resultados
+## 6.2. Análisis Detallado de Resultados
 
 #### A. Catálogo de Álbumes (HU01)
 * **Comportamiento:** Presenta la mejora más significativa de toda la aplicación, reduciendo su consumo total en **9,9 MB (−10,5 %)**.
 * **Causa técnica:** Esta disminución proviene principalmente de la **memoria nativa**, la cual pasó de **45,0 MB a 35,5 MB**. Al ser la vista con mayor densidad de imágenes simultáneas (portadas de discos en formato de cuadrícula), la implementación del formato de decodificación adaptable `PREFER_RGB_565` y la limpieza de caché en `onTrimMemory` optimizaron drásticamente el espacio reservado para los Bitmaps.
 * **Evidencia visual:** 
 
-| <img width="auto" height="auto" alt="V1-1" src="https://github.com/user-attachments/assets/e1ec06a1-ec5d-4ebb-8640-b83d938eefad" /> | |
-<img width="auto" height="auto" alt="V2-1" src="https://github.com/user-attachments/assets/25e308c8-dafa-4d6a-890a-45c889714483" /> |
+V1-1:
+<img width="auto" height="auto" alt="V1-1" src="https://github.com/user-attachments/assets/e1ec06a1-ec5d-4ebb-8640-b83d938eefad" /> 
+
+V2-1:
+<img width="auto" height="auto" alt="V2-1" src="https://github.com/user-attachments/assets/25e308c8-dafa-4d6a-890a-45c889714483" />
 
 
   * En la captura **`V1-1.jpg`** (versión inicial), el consumo total en el catálogo alcanza los **93,9 MB** (con 45,0 MB en memoria nativa).
   * En la captura **`V2-1.jpg`** (versión optimizada), el consumo desciende a **84,0 MB** (con 35,5 MB en memoria nativa).
 
+#### B. Pantalla de Comentarios (HU07)
+* **Comportamiento:** Registra una reducción adicional de **2,4 MB (−3,2 %)**, pasando de 74,8 MB a 72,4 MB.
+* **Causa técnica:** Aunque es un flujo más acotado, la reutilización de widgets de comentarios y la correcta liberación de referencias del formulario impidieron acumulaciones innecesarias de objetos en el heap durante la inserción de valoraciones.
+* **Evidencia visual:** 
 
+V1-5:
+<img width="auto" height="auto" alt="V1-5" src="https://github.com/user-attachments/assets/1381d818-044f-468c-9100-01e1598dd74f" />
+
+V2-5:
+<img width="auto" height="auto" alt="V2-5" src="https://github.com/user-attachments/assets/8d1f0e40-58d5-412f-b7c8-8e9c852cad22" />
+
+  * La captura **`V1-5.jpg`** muestra el estado base de la pantalla de comentarios con **74,8 MB**.
+  * La captura **`V2-5.jpg`** refleja el consumo optimizado de **72,4 MB**.
+
+### 6.3. Análisis de Memoria Profunda (Heap Dump)
+
+El análisis de las instantáneas de memoria (*Heap Dumps*) ejecutadas mediante el *Profiler* de Android Studio confirma la eficiencia en la gestión de objetos gráficos:
+
+* **Bitmaps Activos:** Los Bitmaps directamente referenciados en uso se mantienen en un rango óptimo y controlado (**4,49 MB** en la versión inicial frente a **3,98 MB** en la versión optimizada).
+* **Gestión de Recursos Huérfanos:** La diferencia radica en la liberación proactiva de objetos. En la versión anterior se acumulaban hasta **19,37 MB** distribuidos en `Bitmaps` sin referencias activas pendientes de recolección, mientras que la nueva implementación purga los recursos de manera inmediata al reciclar celdas de adaptadores y cambiar de fragmentos.
+* **Evidencia visual:**
+
+V1-7:
+<img width="auto" height="auto" alt="V1-7" src="https://github.com/user-attachments/assets/001cc4ad-7436-453e-a4aa-4c1cb7c78fe7" />
+
+V2-7:
+<img width="2880" height="1800" alt="V2-7" src="https://github.com/user-attachments/assets/c5e68911-1dc3-4722-b34f-1905627590b2" />
+
+
+  * **`V1-7.jpg`** (Heap Dump versión anterior): Muestra una mayor retención de objetos y tamaños nativos distribuidos en memoria.
+  * **`V2-7.jpg`** (Heap Dump versión optimizada): Muestra un conteo limpio y acotado de instancias de `Bitmap` (con un tamaño nativo total de **3.978.707 bytes**), evidenciando la ausencia de fugas y un recolector de basura (*GC*) operando de forma eficiente.
 
 ## 7. Conclusiones
 
