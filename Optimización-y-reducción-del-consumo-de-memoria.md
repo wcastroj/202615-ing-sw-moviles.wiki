@@ -13,14 +13,6 @@ posibles fugas de memoria durante el desarrollo y se habilitaron la
 reducción de código y la eliminación de recursos no utilizados en la
 configuración de compilación para producción.
 
-Las modificaciones fueron verificadas mediante pruebas unitarias y la
-compilación de la variante debug. Aunque las pruebas funcionales y de
-compilación fueron satisfactorias, no se cuenta todavía con mediciones
-comparativas de consumo de memoria antes y después de los cambios. Por
-esta razón, el resultado se presenta como una optimización técnica
-implementada y validada funcionalmente, no como una reducción porcentual
-de RAM ya cuantificada.
-
 ## 2. Contexto y problema identificado
 
 La aplicación presenta pantallas de catálogo y detalle que trabajan con
@@ -279,14 +271,5 @@ posibles fugas durante el desarrollo, mientras que la configuración de
 R8 y `shrinkResources` prepara la variante release para reducir código y
 recursos no utilizados.
 
-Los resultados de las pruebas reportadas y la compilación debug indican
-que los cambios verificados mantienen el comportamiento esperado. Sin
-embargo, para determinar el impacto real sobre el consumo total de
-memoria es necesario complementar estas verificaciones con mediciones
-comparativas mediante Android Studio Memory Profiler.
-
-En consecuencia, el trabajo deja una base técnica para una gestión más
-eficiente de los recursos de la aplicación y establece actividades
-concretas para medir y continuar mejorando su desempeño.
 
 ------------------------------------------------------------------------
