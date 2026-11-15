@@ -32,7 +32,7 @@
 
 - [ Velocidad iteración 1](velocidad-sp1)
 
-- [ Micro optimizaciones](optimizaciones-sp1)
+- [ Micro optimizaciones](Micro‐optimizaciones-Sprint-2)
 
 - [ Optimización del consumo de memoria](Optimización-y-reducción-del-consumo-de-memoria)
 
