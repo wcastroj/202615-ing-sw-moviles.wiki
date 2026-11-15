@@ -3,21 +3,35 @@
 Aquí se consolidan los diferentes modelos de arquitectura empleados para el Sprint 1.
 
 ## Diagrama de contexto
-<img width="auto" height="auto" alt="Modelo de contexto HU01-HU02" src="https://github.com/user-attachments/assets/615cf584-e4df-46a9-beac-6c00fc27924e" />
+
+<img width="auto" height="auto" alt="Modelo de contexto Login-HU03-HU04-HU07" src="https://github.com/user-attachments/assets/d1b0062d-9884-452e-b922-8d25d2c5a634" />
 
 ---
 
 ## Diagrama de clases
-Diagrama de clases 
-La aplicación sigue el patrón MVVM, complementado con los patrones Repository y Service Adapter. Para facilitar la lectura, el modelo de clases se divide en tres diagramas, uno por capa: Presentación, Capa de datos y Modelos. 
 
-Los tres diagramas forman un único modelo 
+Los siguientes diagramas representan una arquitectura MVVM estructurada y desacoplada, donde la capa de presentación (UI, con Fragments y widgets personalizados) observa reactivamente el estado expuesto mediante LiveData por los ViewModels, separando la vista del ciclo de vida y la lógica de negocio. Los ViewModels delegan la obtención y mutación de datos al patrón Repository (para este sprint PerformerRepository), el cual actúa como fuente única de verdad y abstrae la procedencia de la información. Por su parte, el repositorio interactúa con el Service Adapter (NetworkServiceAdapter), un Singleton sobre Volley que centraliza las peticiones HTTP REST hacia los endpoints del backend y transforma las respuestas JSON en Models de dominio fuertemente tipados (Album, Performer, Comment). Finalmente, la vinculación visual incorpora Adapters basados en RecyclerView desacoplados como RelatedAlbumsAdapter garantizando un reciclaje eficiente de vistas para la navegación y presentación fluida de colecciones.
 
-Las dependencias van siempre en un solo sentido: 
+> [!WARNING]
+> Estos diagramas se encuentran acotados a cada historia de usuario, por lo que si se contempla una clase abstraída (solamente con su nombre), puede revisar en detalle su implementación en [los diagramas del sprint anterior](diseno-sistema).
 
-Presentación (View → ViewModel) → Capa de datos (Repository → Service Adapter) → API REST 
+### Login
 
-Las tres capas usan las clases del diagrama de Modelos, y ninguna capa conoce a la que está por encima. 
+<img width="auto" height="auto" alt="Diagrama de clases Login" src="https://github.com/user-attachments/assets/6c4ead39-493f-46c8-a64b-2ad862b3baa9" />
+
+### HU03
+
+<img width="auto" height="auto" alt="Diagrama de clases HU03" src="https://github.com/user-attachments/assets/a3fb7c04-b1b0-4f59-9f59-c7ca087f8300" />
+
+
+### HU04
+
+<img width="auto" height="auto" alt="Diagrama de clases HU04" src="https://github.com/user-attachments/assets/cf7ba9cd-9a9d-4ea7-ad89-640d29b10229" />
+
+
+### HU07
+
+<img width="auto" height="auto" alt="Diagrama de clases HU07" src="https://github.com/user-attachments/assets/4090d1bb-d300-4158-a3ad-c17549e01acd" />
 
  
 ### Presentación: 
