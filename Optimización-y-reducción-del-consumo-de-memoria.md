@@ -323,8 +323,7 @@ utilizarse, actualizar listas de manera diferencial, reutilizar vistas,
 optimizar recorridos de colecciones y responder a las notificaciones de
 presión de memoria del sistema operativo.
 
-La incorporación de LeakCanary aporta una herramienta para detectar
-posibles fugas durante el desarrollo, mientras que la configuración de
+La configuración de
 R8 y `shrinkResources` prepara la variante release para reducir código y
 recursos no utilizados.
 
