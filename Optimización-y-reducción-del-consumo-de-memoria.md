@@ -65,16 +65,7 @@ del sistema operativo.
 
 ### 4.1. Herramientas de diagnóstico y configuración de compilación
 
-Se incorporó LeakCanary como dependencia de desarrollo para facilitar la
-identificación de posibles fugas de memoria durante la ejecución de la
-aplicación en modo debug.
-
-En la configuración de compilación para release se habilitaron:
-
--   `minifyEnabled`: permite reducir y optimizar el código mediante R8.
--   `shrinkResources`: permite eliminar recursos que no se utilizan.
-
-Adicionalmente, se actualizaron las reglas de `proguard-rules.pro` para
+Se actualizaron las reglas de `proguard-rules.pro` para
 conservar los elementos que requieren reflexión o que son utilizados por
 bibliotecas y procesos de serialización, incluyendo configuraciones
 relacionadas con Volley, Glide y los modelos JSON.
