@@ -17,8 +17,11 @@ En el siguiente link podrá descargar el inventario de la estrategia de pruebas 
 
 ### Pruebas manuales
 
-En el siguiente enlace se encuentran los videos de las pruebas manuales de acuerdo con la estrategia de pruebas, sus casos ejecutados y la evidencia correspondiente:
+En el siguiente enlace se encuentran los videos de las pruebas manuales de acuerdo con la estrategia de pruebas, sus casos ejecutados y la evidencia correspondiente.
 
 [Ir a las grabaciones](https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgDgDWjiOz8MSb6PlL-pUoMQATMWvur011UyDaIgdU3hK-M?e=ePWE6I)
+
+> INFO
+> Estas pruebas se realizaron en un dispositivo Android versión 15 AQ3A.240912.001, marca Xiaomi modelo POCO X6 5G.
 
 
