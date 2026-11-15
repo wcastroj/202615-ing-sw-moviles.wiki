@@ -2,13 +2,14 @@
 
 Para este Sprint abordamos las siguientes historias de usuario para los usuarios Visitante y Coleccionista:
 - [HU03 Consultar catálogo de álbumes](HU03)
-- [HU04 Consultar la información detallada de un álbum](HU04)
-- [HU07 Agregar comentario a un álbum](HU07)
+- [HU04 Consultar la información detallada de un artista](HU04)
+- [HU07 Comentar un álbum](HU07)
 
 Con base en el alcance mencionado, a continuación se muestran los artefactos implementados para esta iteración en detalle.
 
 > [!TIP]
-> Para ver la APK de esta versión, puede dirigirse al [release](/wcastroj/202615-ing-sw-moviles/releases/tag/2.0.0) y descargar el archivo `base.apk`, o en el último Action del release v2.0.0 [Build] ver su artefacto.
+> Para ver la APK de esta versión, puede dirigirse al [release](/wcastroj/202615-ing-sw-moviles/releases/tag/2.0.0) y descargar el archivo `base.apk`, o en el último [Action]() del release v2.0.0 descargar su artefacto como se muestra a continuación.
+RBD: IMAGEN SOBRE BUILD
 
 ### Estrategia de pruebas
 
