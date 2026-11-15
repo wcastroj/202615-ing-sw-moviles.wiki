@@ -73,9 +73,6 @@ Las pruebas de integración se enfocaron en validar la correcta comunicación y 
 > 
 > Pixel 8 API 35
 > 
-> Motorola Moto G54 5G - Android v15 API 35 - 8GB RAM
-> 
-> Samsung Galaxy A24 (SM-A2425M) - Android v16 API 36 - 4GB RAM
 
 ### Pruebas manuales
 
