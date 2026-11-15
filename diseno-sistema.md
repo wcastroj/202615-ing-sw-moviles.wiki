@@ -8,47 +8,17 @@ Aquí se consolidan los diferentes modelos de arquitectura empleados para el Spr
 ---
 
 ## Diagrama de clases
-Diagrama de clases 
-La aplicación sigue el patrón MVVM, complementado con los patrones Repository y Service Adapter. Para facilitar la lectura, el modelo de clases se divide en tres diagramas, uno por capa: Presentación, Capa de datos y Modelos. 
 
-Los tres diagramas forman un único modelo 
+Estos diagramas representan una arquitectura MVVM estructurada y desacoplada, donde la capa de presentación (UI, con Fragments y widgets personalizados) observa reactivamente el estado expuesto mediante LiveData por los ViewModels, separando la vista del ciclo de vida y la lógica de negocio. Los ViewModels delegan la obtención y mutación de datos al patrón Repository (con AlbumRepository), el cual actúa como fuente única de verdad y abstrae la procedencia de la información. Por su parte, el repositorio interactúa con el Service Adapter (NetworkServiceAdapter), un Singleton sobre Volley que centraliza las peticiones HTTP REST hacia los endpoints del backend y transforma las respuestas JSON en Models de dominio fuertemente tipados (Album, Performer, Comment). Finalmente, la vinculación visual incorpora Adapters basados en RecyclerView encapsulados mediante CatalogAdapter dentro de CatalogListWidget garantizando un reciclaje eficiente de vistas para la navegación y presentación fluida de colecciones.
 
-Las dependencias van siempre en un solo sentido: 
+## HU001
 
-Presentación (View → ViewModel) → Capa de datos (Repository → Service Adapter) → API REST 
+<img width="auto" height="auto" alt="Diagrama de clases HU01" src="https://github.com/user-attachments/assets/7f5223a5-a54a-41bf-87ca-195632a8eb0c" />
 
-Las tres capas usan las clases del diagrama de Modelos, y ninguna capa conoce a la que está por encima. 
 
- 
-### Presentación: 
+## HU002
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/f0178fb4-bb02-475c-a361-2cebd2023e25" />
-
- 
-Este diagrama corresponde a la View y al ViewModel de MVVM. Cada pantalla de la app es un Fragment («view») con su propio ViewModel («viewmodel»). 
-
-El Fragment observa los LiveData que expone el ViewModel y se actualiza cuando cambian. También le pasa las acciones del usuario, como cargar datos o guardar un formulario. 
-
-El ViewModel no tiene ninguna referencia al Fragment. Por eso su estado sobrevive a cambios de configuración, como la rotación del dispositivo. 
-
-Los ViewModels no llaman a la API directamente: obtienen y envían datos solo a través de un Repository del diagrama de Capa de datos. 
-
- 
-
-### Capa de datos: Repository y Service Adapter 
-<img width="auto" height="auto" alt="Diagrama en blanco (3)" src="https://github.com/user-attachments/assets/ee77c09a-2543-4a48-ba2e-8bebb61092e8" />
-
- 
-Este diagrama muestra cómo la app obtiene y envía información a la API REST. 
-
-Repository: los repositorios son la única fuente de datos para los ViewModels
-
-Service Adapter: NetworkServiceAdapter es la única clase que se comunica con la API. Conoce la URL base, hace las peticiones HTTP y convierte las respuestas JSON en objetos del diagrama de Modelos. Es un Singleton, para que toda la app comparta una sola cola de peticiones.  
-
-### Modelos: 
-
-<img width="1298" height="654" alt="image" src="https://github.com/user-attachments/assets/9df4a938-61c6-412b-99db-582071865a20" />
-
+<img width="auto" height="auto" alt="Diagrama de clases HU02" src="https://github.com/user-attachments/assets/1aa55ff9-4436-43c0-a703-ae0f09c44569" />
 
 ---
 
