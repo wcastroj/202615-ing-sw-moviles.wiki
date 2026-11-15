@@ -1,6 +1,7 @@
 ## Sprint 2 Resumen
 
 Para este Sprint abordamos las siguientes historias de usuario para los usuarios Visitante y Coleccionista:
+- Login (no se contempla como una HU pero es requerida para contemplar los 2 roles de la aplicación)
 - [HU03 Consultar catálogo de álbumes](HU03)
 - [HU04 Consultar la información detallada de un artista](HU04)
 - [HU07 Comentar un álbum](HU07)
