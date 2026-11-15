@@ -57,12 +57,18 @@ Las pruebas de integración se enfocaron en validar la correcta comunicación y 
 ...
 
 > [!NOTE]
-> Estas Pruebas se realizaron en los siguientes emuladores y en los dispositivos físicos
+> Estas Pruebas se realizaron en los siguientes emuladores y en los dispositivos físicos:
+> 
 > Nexus 5 API 22
+> 
 > Nexus 6 API 21
+> 
 > Pixel 6 API 33
+> 
 > Pixel 8 API 35
+> 
 > Motorola Moto G54 5G - Android v15 API 35 - 8GB RAM
+> 
 > Samsung Galaxy A24 (SM-A2425M) - Android v16 API 36 - 4GB RAM
 
 ### Pruebas manuales
@@ -71,7 +77,7 @@ En el siguiente enlace se encuentran los videos de las pruebas manuales de acuer
 
 [Ir a las grabaciones](https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgDgDWjiOz8MSb6PlL-pUoMQATMWvur011UyDaIgdU3hK-M?e=ePWE6I)
 
-> [!WARNING]
+> [!NOTE]
 > Estas pruebas se realizaron en un dispositivo físico Xiaomi POCO X6 5G - Android v15 AQ3A.240912.001 - 8GB RAM.
 
 
