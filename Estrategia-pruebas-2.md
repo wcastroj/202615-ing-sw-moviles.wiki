@@ -27,7 +27,7 @@ Estas pruebas se realizaron de forma incremental durante el desarrollo de cada h
 ...
 
 > [!NOTE]
-> Estas pruebas se realizaron en los emuladores Nexus 5X API 22.
+> Estas Pruebas se realizaron en los emuladores Nexus 5X API 22 y en los dispositivos físicos.
 
 ### Pruebas manuales
 
