@@ -29,7 +29,7 @@ RBD: IMAGEN SOBRE BUILD
 
 ### Micro optimizaciones
 
-[Ir a Micro optimizaciones](optimizaciones-sp1)
+[Ir a Micro optimizaciones](Micro‐optimizaciones-Sprint-2)
 
 ### Perfilamiento de la app
 
