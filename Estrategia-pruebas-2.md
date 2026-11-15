@@ -14,6 +14,20 @@ En el siguiente link podrá descargar el inventario de la estrategia de pruebas 
 
 ## Resultados de ejecución de pruebas
 
+### Pruebas unitarias
+
+Estas pruebas se realizaron de forma incremental durante el desarrollo de cada historia de usuario, cubriendo tanto los flujos principales como los escenarios de error y posibles casos frontera mediante el uso de mocks. Adicionalmente, el equipo cuenta con un Action que ejecuta automáticamente toda la suite de pruebas antes de permitir cualquier merge hacia la rama develop, garantizando que solo se integre código validado y estable. A continuación, se puede acceder al [enlace]() para consultar el historial y los resultados de ejecución.
+
+### Pruebas de integración
+
+...
+
+### Pruebas E2E
+
+...
+
+> [!NOTE]
+> Estas pruebas se realizaron en los emuladores Nexus 5X API 22.
 
 ### Pruebas manuales
 
