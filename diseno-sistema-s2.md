@@ -33,37 +33,6 @@ Los siguientes diagramas representan una arquitectura MVVM estructurada y desaco
 
 <img width="auto" height="auto" alt="Diagrama de clases HU07" src="https://github.com/user-attachments/assets/4090d1bb-d300-4158-a3ad-c17549e01acd" />
 
- 
-### Presentación: 
-
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/f0178fb4-bb02-475c-a361-2cebd2023e25" />
-
- 
-Este diagrama corresponde a la View y al ViewModel de MVVM. Cada pantalla de la app es un Fragment («view») con su propio ViewModel («viewmodel»). 
-
-El Fragment observa los LiveData que expone el ViewModel y se actualiza cuando cambian. También le pasa las acciones del usuario, como cargar datos o guardar un formulario. 
-
-El ViewModel no tiene ninguna referencia al Fragment. Por eso su estado sobrevive a cambios de configuración, como la rotación del dispositivo. 
-
-Los ViewModels no llaman a la API directamente: obtienen y envían datos solo a través de un Repository del diagrama de Capa de datos. 
-
- 
-
-### Capa de datos: Repository y Service Adapter 
-<img width="auto" height="auto" alt="Diagrama en blanco (3)" src="https://github.com/user-attachments/assets/ee77c09a-2543-4a48-ba2e-8bebb61092e8" />
-
- 
-Este diagrama muestra cómo la app obtiene y envía información a la API REST. 
-
-Repository: los repositorios son la única fuente de datos para los ViewModels
-
-Service Adapter: NetworkServiceAdapter es la única clase que se comunica con la API. Conoce la URL base, hace las peticiones HTTP y convierte las respuestas JSON en objetos del diagrama de Modelos. Es un Singleton, para que toda la app comparta una sola cola de peticiones.  
-
-### Modelos: 
-
-<img width="1298" height="654" alt="image" src="https://github.com/user-attachments/assets/9df4a938-61c6-412b-99db-582071865a20" />
-
-
 ---
 
 ## Diagrama GUI
