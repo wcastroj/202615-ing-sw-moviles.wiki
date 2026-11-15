@@ -9,8 +9,7 @@ Para este Sprint abordamos las siguientes historias de usuario para los usuarios
 Con base en el alcance mencionado, a continuación se muestran los artefactos implementados para esta iteración en detalle.
 
 > [!TIP]
-> Para ver la APK de esta versión, puede dirigirse al [release](/wcastroj/202615-ing-sw-moviles/releases/tag/2.0.0) y descargar el archivo `base.apk`, o en el último [Action]() del release v2.0.0 descargar su artefacto como se muestra a continuación.
-RBD: IMAGEN SOBRE BUILD
+> Descarga el archivo `base.apk` desde el [release v2.0.0](/wcastroj/202615-ing-sw-moviles/releases/tag/2.0.0) para ver el resultado de esta iteración o descargando el artefacto generado en la última ejecución del [Action Build](/wcastroj/202615-ing-sw-moviles/actions/workflows/build-apk.yml). Este plus técnico se ha configurado para compilar el artefacto automáticamente; puede revisar los detalles de la implementación de este Action en [Generación de APK automática](Generación-de-APK-automática).
 
 ### Estrategia de pruebas
 
