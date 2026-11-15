@@ -57,7 +57,7 @@ Las pruebas de integración se enfocaron en validar la correcta comunicación y 
 ...
 
 > [!NOTE]
-> Estas Pruebas se realizaron en los siguientes emuladores y en los dispositivos físicos:
+> Estas pruebas se realizaron en los siguientes emuladores y en los dispositivos físicos:
 > 
 > Nexus 5 API 22
 > 
