@@ -1,19 +1,20 @@
-# Sprint 1
+## Sprint 2 Resumen
 
-Para este Sprint abordamos las siguientes historias de usuario enfocadas en el usuario Visitante:
-- [HU01 Consultar catálogo de álbumes](HU01)
-- [HU02 Consultar la información detallada de un álbum](HU02)
+Para este Sprint abordamos las siguientes historias de usuario para los usuarios Visitante y Coleccionista:
+- [HU03 Consultar catálogo de álbumes](HU03)
+- [HU04 Consultar la información detallada de un álbum](HU04)
+- [HU07 Agregar comentario a un álbum](HU07)
 
-Partiendo de este alcance, a continuación se muestran los artefactos implementados para esta iteración en detalle.
+Con base en el alcance mencionado, a continuación se muestran los artefactos implementados para esta iteración en detalle.
 
 > [!TIP]
-> Para ver la APK de esta versión, puede dirigirse al [release](/wcastroj/202615-ing-sw-moviles/releases/tag/1.0.0) y descargar el archivo `base.apk`.
+> Para ver la APK de esta versión, puede dirigirse al [release](/wcastroj/202615-ing-sw-moviles/releases/tag/2.0.0) y descargar el archivo `base.apk`, o en el último Action del release v2.0.0 [Build] ver su artefacto.
 
-## Estrategia de pruebas
+### Estrategia de pruebas
 
 [Ir a Estrategia de pruebas](estrategia-pruebas-2)
 
-## Diseño arquitectónico del sistema
+### Diseño arquitectónico del sistema
 
 [Ir a Diseño arquitectónico del sistema](diseno-sistema-s2)
 
