@@ -65,8 +65,11 @@ Las pruebas de integración se enfocaron en validar la correcta comunicación y 
 ### Pruebas E2E
 
 Reporte E2E – Pixel 6, Android 13 (API 33) [android13_api33](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgArYYXPRg4RQYQ_EPObCvTMAa7qP_2xg1eVWR3xfUikIII?e=rC12g0)
-Reporte E2E – Pixel 8, Android 15 (API 35) [android15_api35](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgA5K3KmkhhLQ7yqj1_GCGOCAd1h71YERW5hsvvCqpycR6c?e=kbteSQ]
+
+Reporte E2E – Pixel 8, Android 15 (API 35) [android15_api35](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgA5K3KmkhhLQ7yqj1_GCGOCAd1h71YERW5hsvvCqpycR6c?e=kbteSQ)
+
 Reporte E2E – Nexus 6, Android 5.0 (API 21) [android5_api21](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgDaQjV3k3UzSIk2kTgYKq1WAVYfNL30FMth0hfBVbLEA7s?e=GOyaDq)
+
 Reporte E2E - Nexus 5 API 22 [android5_api22][https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgAnwbN3SHagRIqepvmunwsCAZJYJW2gIfVOOSndA9Z4jGA?e=6Bc0ZB]
 
 ...
