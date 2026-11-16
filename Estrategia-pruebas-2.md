@@ -64,6 +64,9 @@ Las pruebas de integración se enfocaron en validar la correcta comunicación y 
 
 ### Pruebas E2E
 
+Las pruebas E2E se implementaron con Espresso y validan los flujos completos de las historias de usuario HU01, HU02, HU03, HU04 y HU07 desde la interfaz, simulando la interacción real del usuario con la aplicación. Para verificar la compatibilidad, se ejecutaron en emuladores con distintas versiones de Android, desde Android 5.0 (API 21) hasta Android 15 (API 35), cubriendo el requisito de funcionamiento a partir de la versión L. A continuación se encuentran los reportes de ejecución de cada dispositivo:
+
+
 Reporte E2E – Pixel 6, Android 13 (API 33) [android13_api33](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgArYYXPRg4RQYQ_EPObCvTMAa7qP_2xg1eVWR3xfUikIII?e=rC12g0)
 
 Reporte E2E – Pixel 8, Android 15 (API 35) [android15_api35](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgA5K3KmkhhLQ7yqj1_GCGOCAd1h71YERW5hsvvCqpycR6c?e=kbteSQ)
