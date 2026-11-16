@@ -85,6 +85,7 @@ Reporte E2E - Nexus 5 API 22 [android5_api22](https://uniandes-my.sharepoint.com
 > [Pixel 8 API 35.zip](https://github.com/user-attachments/files/34891513/Pixel.8.API.35.zip)
 
 
+
 ### Pruebas manuales
 
 En el siguiente enlace se encuentran los videos de las pruebas manuales de acuerdo con la estrategia de pruebas, sus casos ejecutados y la evidencia correspondiente.
