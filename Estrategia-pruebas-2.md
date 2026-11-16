@@ -16,8 +16,9 @@ En el siguiente link podrá descargar el inventario de la estrategia de pruebas 
 
 [ Script Performer Unitarias](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/network/PerformerParserTest.kt)
 
-[ Script Performe Detail Unitarios](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/network/PerformerDetailParserTest.kt)
+[ Script Performe Detail Unitarias](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/network/PerformerDetailParserTest.kt)
 
+[Script Comment Album Unitarias](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/ui/widgets/AddCommentWidgetTest.kt)
 
 [Script Album Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/AlbumRepositoryTest.kt)
 
@@ -26,6 +27,8 @@ En el siguiente link podrá descargar el inventario de la estrategia de pruebas 
 [Script Performer Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/PerformerRepositoryTest.kt)
 
 [Script Peformer Detail Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/PerformerDetailRepositoryTest.kt)
+
+[Script Comment Album Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/AlbumCommentRepositoryTest.kt)
 
 
 [Script Album Detail E2E](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/androidTest/java/com/example/vinyls_application/e2e/AlbumDetailE2ETest.kt)
