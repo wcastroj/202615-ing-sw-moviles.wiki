@@ -60,7 +60,7 @@ Estas pruebas se realizaron de forma incremental durante el desarrollo de cada h
 
 Las pruebas de integración se enfocaron en validar la correcta comunicación y el flujo de datos entre los componentes clave de la aplicación. Específicamente, estas pruebas se implementaron y ejecutaron sobre las clases encargadas de la gestión de la información, las cuales pueden ser consultadas en el directorio de [repositorios](/wcastroj/202615-ing-sw-moviles/tree/develop/app/src/test/java/com/example/vinyls_application/repositories). Al igual que la suite anterior, estas pruebas están configuradas para ejecutarse de manera automática dentro del mismo Action, garantizando que la integración de los módulos se mantenga estable y funcional antes de aprobar cualquier cambio hacia la rama develop.
 
-<img width="1877" height="890" alt="image" src="https://github.com/user-attachments/assets/1d6bfb11-80ea-4107-a3b7-838e1382e744" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/1d6bfb11-80ea-4107-a3b7-838e1382e744" />
 
 ### Pruebas E2E
 
