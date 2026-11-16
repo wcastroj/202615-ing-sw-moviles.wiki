@@ -40,7 +40,7 @@
 
 - [ Retrospectiva Sprint 1](Retrospectiva-Sprint1)
 
-- [Perfilamiento de la app](reporte)
+- [Perfilamiento de la app](Perfilamiento)
 
 ### [Sprint 3](Sprint-3)
 - [Estrategia de pruebas](estrategia-pruebas)
