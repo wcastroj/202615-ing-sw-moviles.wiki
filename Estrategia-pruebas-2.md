@@ -97,4 +97,6 @@ En el siguiente enlace se encuentran los videos de las pruebas manuales de acuer
 
 ### Análisis de desempeño 
 
+El análisis de desempeño se realizó con el Android Studio Profiler sobre las historias de usuario HU01, HU02, HU03, HU04 y HU07. Antes de aplicar las optimizaciones, se perfiló la versión inicial de la aplicación en un Motorola moto g54 5G para obtener una línea base, y una vez aplicadas, la versión final se perfiló en tres dispositivos físicos de distinta gama: Motorola moto g54 5G (8 GB RAM, Android 15), Samsung Galaxy A24 (4 GB RAM, Android 16) y Motorola moto g15 (4 GB RAM, Android 15). En cada dispositivo se ejecutó el mismo recorrido por la aplicación, registrando el uso de CPU, memoria e hilos mediante *Live Telemetry* y los objetos creados mediante *Java/Kotlin Allocations*. Los resultados detallados de cada medición se pueden consultar en el siguiente enlace: [Perfilamiento de la app](reporte)
+
 
