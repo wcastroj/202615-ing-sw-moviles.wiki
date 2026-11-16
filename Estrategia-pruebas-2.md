@@ -52,16 +52,22 @@ Durante la ejecución de la estrategia de pruebas correspondiente a esta entrega
 
 Estas pruebas se realizaron de forma incremental durante el desarrollo de cada historia de usuario, cubriendo tanto los flujos principales como los escenarios de error y posibles casos frontera mediante el uso de mocks. Adicionalmente, el equipo cuenta con un Action que ejecuta automáticamente toda la suite de pruebas antes de permitir cualquier merge hacia la rama develop, garantizando que solo se integre código validado y estable. A continuación, se puede acceder al [enlace](/wcastroj/202615-ing-sw-moviles/actions/workflows/pull-request-to-develop.yml) para consultar el historial y los resultados de ejecución.
 
-<img width="auto" height="auto" alt="imagen" src="https://github.com/user-attachments/assets/5da681fc-168f-4955-ab7c-99ca8caef305" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/64d1e141-e581-49d4-9ccd-53eba24658ab" />
+
 
 
 ### Pruebas de integración
 
 Las pruebas de integración se enfocaron en validar la correcta comunicación y el flujo de datos entre los componentes clave de la aplicación. Específicamente, estas pruebas se implementaron y ejecutaron sobre las clases encargadas de la gestión de la información, las cuales pueden ser consultadas en el directorio de [repositorios](/wcastroj/202615-ing-sw-moviles/tree/develop/app/src/test/java/com/example/vinyls_application/repositories). Al igual que la suite anterior, estas pruebas están configuradas para ejecutarse de manera automática dentro del mismo Action, garantizando que la integración de los módulos se mantenga estable y funcional antes de aprobar cualquier cambio hacia la rama develop.
 
-<img width="auto" height="auto" alt="imagen" src="https://github.com/user-attachments/assets/5da681fc-168f-4955-ab7c-99ca8caef305" />
+<img width="1877" height="890" alt="image" src="https://github.com/user-attachments/assets/1d6bfb11-80ea-4107-a3b7-838e1382e744" />
 
 ### Pruebas E2E
+
+Reporte E2E – Pixel 6, Android 13 (API 33) [android13_api33](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgArYYXPRg4RQYQ_EPObCvTMAa7qP_2xg1eVWR3xfUikIII?e=rC12g0)
+Reporte E2E – Pixel 8, Android 15 (API 35) [android15_api35](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgA5K3KmkhhLQ7yqj1_GCGOCAd1h71YERW5hsvvCqpycR6c?e=kbteSQ]
+Reporte E2E – Nexus 6, Android 5.0 (API 21) [android5_api21](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgDaQjV3k3UzSIk2kTgYKq1WAVYfNL30FMth0hfBVbLEA7s?e=GOyaDq)
+Reporte E2E - Nexus 5 API 22 [android5_api22][https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgAnwbN3SHagRIqepvmunwsCAZJYJW2gIfVOOSndA9Z4jGA?e=6Bc0ZB]
 
 ...
 
