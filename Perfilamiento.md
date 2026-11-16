@@ -73,7 +73,7 @@ La versión optimizada reduce el uso de CPU en los pasos de mayor trabajo, carga
  
 Cada reporte incluye el consumo de recursos por historia de usuario, el análisis de objetos creados y las capturas del Profiler.
  
-- [moto g54 · versión inicial](enlace)
+- [moto g54 · versión inicial](https://github.com/user-attachments/files/34893568/Perfilamiento.moto.g54.pdf)
 - [moto g54 · versión optimizada](enlace)
 - [Samsung Galaxy A24 · versión optimizada](enlace)
 - [moto g15 · versión optimizada](enlace)
