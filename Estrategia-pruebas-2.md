@@ -95,4 +95,6 @@ En el siguiente enlace se encuentran los videos de las pruebas manuales de acuer
 > [!NOTE]
 > Estas pruebas se realizaron en un dispositivo físico Xiaomi POCO X6 5G - Android v15 AQ3A.240912.001 - 8GB RAM.
 
+### Análisis de desempeño 
+
 
