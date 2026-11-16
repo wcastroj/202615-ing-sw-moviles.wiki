@@ -75,16 +75,13 @@ Reporte E2E - Nexus 5 API 22 [android5_api22](https://uniandes-my.sharepoint.com
 ...
 
 > [!NOTE]
-> Estas pruebas se realizaron en los siguientes emuladores y en los dispositivos físicos:
+> Tambien en el siguiente link se puede descarga los archivos zip para descargar
 > 
-> Nexus 5 API 22
-> 
-> Nexus 6 API 21
-> 
-> Pixel 6 API 33
-> 
-> Pixel 8 API 35
-> 
+> [Nexus 5 Api 22.zip](https://github.com/user-attachments/files/34891510/Nexus.5.Api.22.zip)
+> [nexus 6 api 21.zip](https://github.com/user-attachments/files/34891511/nexus.6.api.21.zip)
+> [pixel 6 api 33.zip](https://github.com/user-attachments/files/34891512/pixel.6.api.33.zip)
+> [Pixel 8 API 35.zip](https://github.com/user-attachments/files/34891513/Pixel.8.API.35.zip)
+
 
 ### Pruebas manuales
 
