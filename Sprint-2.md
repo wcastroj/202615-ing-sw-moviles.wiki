@@ -39,6 +39,10 @@ Con base en el alcance mencionado, a continuación se muestran los artefactos im
 
 [Ir Reuniones del sprint2](reuniones-sprint2)
 
+### Retrospectiva del Sprint1
+
+[Ir Retrospectiva del Sprint1](Retrospectiva-Sprint1)
+
 ### Perfilamiento de la app
 
 [Ir a Perfilamiento de la app](reporte)
