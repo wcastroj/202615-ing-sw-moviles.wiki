@@ -35,9 +35,9 @@ Con base en el alcance mencionado, a continuación se muestran los artefactos im
 
 [Ir Optimización de memoria](Optimización-y-reducción-del-consumo-de-memoria)
 
-### Micro optimizaciones
+### Reuniones del sprint2
 
-[Ir a Micro optimizaciones](Micro‐optimizaciones-Sprint-2)
+[Ir Reuniones del sprint2](reuniones-sprint2)
 
 ### Perfilamiento de la app
 
