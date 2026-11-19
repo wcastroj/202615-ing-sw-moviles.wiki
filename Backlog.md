@@ -12,3 +12,4 @@ Asignación de las tareas para cada uno de los Sprint de desarrollo.
 | HU06 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | 3 | Sprint 3 | Media | [Ir al detalle](HU06) |
 | HU07 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | 3 | Sprint 2 | Baja | [Ir al detalle](HU07) |
 | HU08 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información |3 | Sprint 3 | Baja | [Ir al detalle](HU08) |
+| HU09 | Consultar el listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interesa | 3 | Sprint 3 | Baja | [Ir al detalle](HU09) |
