@@ -49,9 +49,13 @@
 
 - [ Reflexión de la estimación de la iteración 2](reflexion-sp2)
 
-- [ Velocidad iteración 1](velocidad-sp2)
+- [ Velocidad iteración 2](velocidad-sp2)
 
 - [ Micro optimizaciones](optimizaciones-sp2)
+
+- [ Reuniones de equipo Sprint 3](reuniones-sprint3)
+
+- [ Retrospectiva Sprint 2](Retrospectiva-Sprint2)
 
 - [Perfilamiento de la app](reporte)
 
