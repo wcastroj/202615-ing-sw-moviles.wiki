@@ -43,9 +43,9 @@
 - [Perfilamiento de la app](Perfilamiento)
 
 ### [Sprint 3](Sprint-3)
-- [Estrategia de pruebas](estrategia-pruebas)
+- [Estrategia de pruebas](estrategia-pruebas-3)
 
-- [Diseño arquitectónico del sistema](diseno-sistema-s2)
+- [Diseño arquitectónico del sistema](diseno-sistema-s3)
 
 - [ Reflexión de la estimación de la iteración 2](reflexion-sp2)
 
