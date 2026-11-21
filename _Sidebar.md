@@ -52,6 +52,7 @@
 - [ Velocidad iteración 2](velocidad-sp2)
 
 - [ Micro optimizaciones](optimizaciones-sp2)
+- [ Optimización del consumo de memoria](Optimización-y-reducción-del-consumo-de-memoria-‐-Sprint-3)
 
 - [ Reuniones de equipo Sprint 3](reuniones-sprint3)
 
