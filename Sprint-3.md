@@ -1,6 +1,6 @@
 ### Estrategia de pruebas
 
-[Ir a Estrategia de pruebas](estrategia-pruebas)
+[Ir a Estrategia de pruebas](estrategia-pruebas-3)
 
 ### Diseño arquitectónico del sistema
 
