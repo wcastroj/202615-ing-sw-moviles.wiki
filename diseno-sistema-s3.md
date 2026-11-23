@@ -44,7 +44,8 @@ Los siguientes diagramas representan una arquitectura MVVM estructurada y desaco
 
 ## Diagrama de componentes
 
-<img width="auto" height="auto" alt="Captura de pantalla 2026-11-08 153421" src="https://github.com/user-attachments/assets/99d4b25f-beb8-4c8c-914f-b5a544b272f7" />
+<img width="auto" height="auto" alt="Diagrama componentes" src="https://github.com/user-attachments/assets/a3d97787-cb91-4e18-b522-728ea8eec2ae" />
+
 
 
 ## Diagrama de paquetes
