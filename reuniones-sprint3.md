@@ -4,4 +4,4 @@
 
 ## Semana 8
 
-[Bitacora_Trabajo_Desarrollo_Movil Semana 8.pdf]()
+[Bitacora_Trabajo_Desarrollo_Movil Semana 8.pdf](https://github.com/user-attachments/files/35331735/Bitacora_desarrollo_apps_moviles_semana8.pdf)
