@@ -64,3 +64,5 @@
 
 - [Reporte análisis de accesibilidad](reporte-accesibilidad)
 
+- [Pruebas de Reconocimiento](Pruebas-de-Reconocimiento)
+
