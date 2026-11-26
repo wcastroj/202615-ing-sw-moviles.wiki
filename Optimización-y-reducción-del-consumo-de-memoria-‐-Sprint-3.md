@@ -2,7 +2,6 @@
 
 Durante la tercera iteración (Sprint 3) se implementaron mejoras orientadas a consolidar la optimización de memoria RAM y la gestión de recursos en **Vinyls Android App** sobre las historias de usuario incorporadas o intervenidas en esta fase (**HU05, HU06, HU08 y HU09**) en la rama `feature/optimizacion-memoria-sprint3`. El trabajo se enfocó en la liberación explícita de referencias y adaptadores al destruir las vistas (`onDestroyView()`), la respuesta ante notificaciones de presión de memoria del sistema mediante `ComponentCallbacks2` y Glide, y la reducción de asignaciones temporales en colecciones y formularios.
 
-Todas las modificaciones se realizaron respetando reglas estrictas de no regresión: **no se modificaron pruebas** (`src/test` ni `src/androidTest`) y se conservaron intactas las implementaciones existentes de corrutinas, reglas de Lint y atributos de accesibilidad.
 
 ## 2. Contexto y problema identificado
 
