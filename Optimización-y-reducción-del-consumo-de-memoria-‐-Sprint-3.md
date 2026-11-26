@@ -73,7 +73,7 @@ Las capturas se obtuvieron en **Android Studio Profiler** sobre el dispositivo *
 
 #### A. Agregar Álbum a Artista (HU08)
 
-- **Comportamiento:** Reduce el consumo total en **19,0 MB (−10,6 %)**, pasando de **178,5 MB** en `HU08_V1.jpg` a **159,5 MB** en `HU08_V2_2.jpg`.
+- **Comportamiento:** Reduce el consumo total en **19,0 MB (−10,6 %)**, pasando de **178,5 MB** en `HU08_V1.jpg` a **159,5 MB** en `HU08_V2.jpg`.
 - **Causa técnica:** La memoria nativa disminuyó de **92,6 MB** a **77,0 MB** (**−15,6 MB**), favorecida por la limpieza explícita del adaptador del `DropdownListWidget` en `onDestroyView()` y la liberación de referencias asociadas al selector al salir de la pantalla.
 - **Evidencia visual:** 
 
@@ -87,7 +87,7 @@ Las capturas se obtuvieron en **Android Studio Profiler** sobre el dispositivo *
 
 #### B. Crear Álbum (HU05)
 
-- **Comportamiento:** Registra una reducción de **6,1 MB (−3,6 %)** en memoria total, pasando de **170,0 MB** en `HU05_V1.jpg` a **163,9 MB** en `HU05_V2_2.jpg`.
+- **Comportamiento:** Registra una reducción de **6,1 MB (−3,6 %)** en memoria total, pasando de **170,0 MB** en `HU05_V1.jpg` a **163,9 MB** en `HU05_V2.jpg`.
 - **Causa técnica:** La limpieza de adaptadores de desplegables y la remoción de `blockBackWhileSaving` en `onDestroyView()`, junto con la respuesta ante `ComponentCallbacks2`, evitan retenciones innecesarias tras el ciclo de vida de la vista.
 - **Evidencia visual:** 
 
