@@ -5,7 +5,7 @@ Durante la tercera iteración (Sprint 3) se implementaron mejoras orientadas a c
 
 ## 2. Contexto y problema identificado
 
-En los flujos del Sprint 3 —creación de álbumes (**HU05**), asociación de pistas (**HU06**), asociación de álbumes a intérpretes mediante selector (**HU08**) y consulta del listado de coleccionistas (**HU09**)— la navegación entre pantallas, el uso de desplegables y la manipulación de listas pueden dejar referencias vivas tras destruir la vista o generar asignaciones evitables.
+En los flujos del Sprint 3 —creación de álbumes (**HU05**), asociación de pistas (**HU06**), asociación de álbumes a intérpretes mediante selector (**HU08**) y consulta del listado de coleccionistas (**HU09**) la navegación entre pantallas, el uso de desplegables y la manipulación de listas pueden dejar referencias vivas tras destruir la vista o generar asignaciones evitables.
 
 Se identificaron oportunidades de mejora en los siguientes aspectos:
 
@@ -18,15 +18,13 @@ Se identificaron oportunidades de mejora en los siguientes aspectos:
 
 ### 3.1. Objetivo general
 
-Optimizar la gestión de memoria y recursos de **Vinyls Android App** en los flujos del Sprint 3 (**HU05, HU06, HU08 y HU09**), liberando recursos al cerrar vistas y respondiendo a señales de presión de memoria sin comprometer pruebas, corrutinas, Lint ni accesibilidad.
+Optimizar la gestión de memoria y recursos de **Vinyls Android App** en los flujos del Sprint 3 (**HU05, HU06, HU08 y HU09**), liberando recursos al cerrar vistas y respondiendo a señales de presión de memoria.
 
 ### 3.2. Objetivos específicos
 
 - Liberar referencias a adaptadores, listeners y callbacks de retroceso en `onDestroyView()`.
 - Responder a notificaciones de presión de memoria (`onTrimMemory` y `onLowMemory`) mediante `ComponentCallbacks2` y Glide.
 - Reducir asignaciones temporales mediante colecciones pre-dimensionadas y recorridos eficientes.
-- Mantener sin regresiones las corrutinas, las correcciones de Lint y las mejoras de accesibilidad.
-- Conservar intactas las suites de pruebas existentes y la compilación del proyecto.
 
 ## 4. Implementación realizada
 
@@ -44,7 +42,7 @@ Optimizar la gestión de memoria y recursos de **Vinyls Android App** en los flu
 
 ### 4.3. Adaptación de bitmaps y no regresión
 
-La utilidad `MemoryUtils.kt` evalúa `ActivityManager.getMemoryInfo()` y la proporción de memoria libre del heap (< 20 % o estado de memoria baja) para seleccionar `RGB_565` (aprox. 2 bytes/píxel) frente a `ARGB_8888` (aprox. 4 bytes/píxel); este ahorro corresponde al tamaño del bitmap decodificado y no al consumo total de RAM de la aplicación. No se tocaron archivos en `src/test` ni `src/androidTest` y se preservaron corrutinas, Lint y accesibilidad.
+La utilidad `MemoryUtils.kt` evalúa `ActivityManager.getMemoryInfo()` y la proporción de memoria libre del heap (< 20 % o estado de memoria baja) para seleccionar `RGB_565` (aprox. 2 bytes/píxel) frente a `ARGB_8888` (aprox. 4 bytes/píxel); este ahorro corresponde al tamaño del bitmap decodificado y no al consumo total de RAM de la aplicación. 
 
 ## 5. Archivos modificados y agregados
 
@@ -77,21 +75,53 @@ Las capturas se obtuvieron en **Android Studio Profiler** sobre el dispositivo *
 
 - **Comportamiento:** Reduce el consumo total en **19,0 MB (−10,6 %)**, pasando de **178,5 MB** en `HU08_V1.jpg` a **159,5 MB** en `HU08_V2_2.jpg`.
 - **Causa técnica:** La memoria nativa disminuyó de **92,6 MB** a **77,0 MB** (**−15,6 MB**), favorecida por la limpieza explícita del adaptador del `DropdownListWidget` en `onDestroyView()` y la liberación de referencias asociadas al selector al salir de la pantalla.
-- **Evidencia visual:** `HU08_V1.jpg` y `HU08_V2_2.jpg`.
+- **Evidencia visual:** 
+
+`HU08_V1.jpg:` 
+
+<img width="auto" height="auto" alt="HU08_V1" src="https://github.com/user-attachments/assets/2ff1be76-a657-4cb6-8717-37c2dd100b25" />
+
+`HU08_V2_2.jpg:`
+<img width="auto" height="auto" alt="HU08_V2" src="https://github.com/user-attachments/assets/85452558-80fe-425c-ae2f-fafff697f7df" />
+
 
 #### B. Crear Álbum (HU05)
 
 - **Comportamiento:** Registra una reducción de **6,1 MB (−3,6 %)** en memoria total, pasando de **170,0 MB** en `HU05_V1.jpg` a **163,9 MB** en `HU05_V2_2.jpg`.
 - **Causa técnica:** La limpieza de adaptadores de desplegables y la remoción de `blockBackWhileSaving` en `onDestroyView()`, junto con la respuesta ante `ComponentCallbacks2`, evitan retenciones innecesarias tras el ciclo de vida de la vista.
-- **Evidencia visual:** `HU05_V1.jpg` y `HU05_V2_2.jpg`.
+- **Evidencia visual:** 
+
+`HU05_V1.jpg:` 
+<img width="auto" height="auto" alt="HU05_V1" src="https://github.com/user-attachments/assets/a6349a7e-93da-4238-821f-a72db7b6a5ed" />
+
+`HU05_V2_2.jpg:`
+<img width="auto" height="auto" alt="HU05_V2" src="https://github.com/user-attachments/assets/33b73a43-036d-4825-b0bf-e4a5485b23fc" />
+
 
 ### 6.3. Análisis de Heap Dump Efectivo
 
 El análisis de *Heap Dumps* filtrados por `Bitmap` en el *Profiler* de Android Studio confirma reducciones puntuales y **0 leaks / 0 duplicates** en las capturas comparadas:
 
-- **HU08 (`HU08_V1_BITMAP_2.jpg` vs. `HU08_V2_BITMAP_2.jpg`):** El conteo total pasó de **190** a **186** objetos (**−4 objetos**), el *Native Size* bajó de **17.311.005 bytes** a **17.236.025 bytes** (**−74.980 bytes**) y el *Retained Size* pasó de **3.301.430 bytes** a **3.301.192 bytes** (**−238 bytes**), con **0 leaks** y **0 duplicates**.
-- **HU05 (`HU05_V1_BITMAP_2.jpg` vs. `HU05_V2_BITMAP_2.jpg`):** El conteo total pasó de **214** a **198** objetos (**−16 objetos**) y el *Retained Size* bajó de **3.659.751 bytes** a **3.655.703 bytes** (**−4.048 bytes**), manteniendo **0 leaks** y **0 duplicates**.
+`HU08_V1_BITMAP.jpg:`
+
+<img width="auto" height="auto" alt="HU08_V1_BITMAP" src="https://github.com/user-attachments/assets/2cd5ce4f-9dae-4b18-8468-384ad8eecb74" />
+
+`HU08_V2_BITMAP.jpg:`
+
+<img width="auto" height="auto" alt="HU08_V2_BITMAP" src="https://github.com/user-attachments/assets/969afbc7-7b3a-4e05-adcd-9f680a26aa9f" />
+
+
+- **HU08 (`HU08_V1_BITMAP.jpg` vs. `HU08_V2_BITMAP.jpg`):** El conteo total pasó de **190** a **186** objetos (**−4 objetos**), el *Native Size* bajó de **17.311.005 bytes** a **17.236.025 bytes** (**−74.980 bytes**) y el *Retained Size* pasó de **3.301.430 bytes** a **3.301.192 bytes** (**−238 bytes**), con **0 leaks** y **0 duplicates**.
+
+`HU05_V1_BITMAP.jpg:`
+<img width="auto" height="auto" alt="HU05_V1_BITMAP" src="https://github.com/user-attachments/assets/a6793c37-679d-492c-aa18-adb087d3da44" />
+
+
+`HU05_V2_BITMAP.jpg:`
+<img width="auto" height="auto" alt="HU05_V2_BITMAP" src="https://github.com/user-attachments/assets/0717d8d1-ce30-48bd-8b3e-880b55273086" />
+
+- **HU05 (`HU05_V1_BITMAP.jpg` vs. `HU05_V2_BITMAP.jpg`):** El conteo total pasó de **214** a **198** objetos (**−16 objetos**) y el *Retained Size* bajó de **3.659.751 bytes** a **3.655.703 bytes** (**−4.048 bytes**), manteniendo **0 leaks** y **0 duplicates**.
 
 ## 7. Conclusiones
 
-La tercera iteración permitió aplicar optimizaciones de memoria focalizadas en los flujos del Sprint 3 (**HU05, HU06, HU08 y HU09**) en la rama `feature/optimizacion-memoria-sprint3`, logrando reducciones medibles de RAM y de objetos/tamaño retenido en *Heap Dump* en **HU08** y **HU05**, sin fugas ni duplicados detectados en las instantáneas analizadas. Todo ello se implementó sin tocar pruebas ni alterar las corrutinas, las correcciones de Lint ni la accesibilidad del proyecto.
+La tercera iteración permitió aplicar optimizaciones de memoria focalizadas en los flujos del Sprint 3 (**HU05, HU06, HU08 y HU09**) en la rama `feature/optimizacion-memoria-sprint3`, logrando reducciones medibles de RAM y de objetos/tamaño retenido en *Heap Dump* en **HU08** y **HU05**, sin fugas ni duplicados detectados en las instantáneas analizadas.
