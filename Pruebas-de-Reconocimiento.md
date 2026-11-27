@@ -133,68 +133,40 @@ tail -n 20 ~/Desktop/oppo_monkey_2000.txt ```
 | Asociar track a álbum | ❌ | No tocó **Asociar track** (`btnAssociateTrack`). |
 | Pantalla de error de red | ✅ | Se mostró durante la exploración (ver H1). |
 
- 
-
-<!--EndFragment-->
-</body>
-</html>
- 
+  
 **Cobertura funcional aproximada:** 9 de 13 flujos alcanzados. Los que faltan son flujos de escritura que necesitan datos válidos en varios campos. Robo escribe texto aleatorio, así que rara vez completa formularios con validaciones.
  
 ## 5. Hallazgos
- 
-\| # \| Tipo \| Descripción \| Evidencia \| Severidad \|
-\|---\|---\|---\|---\|---\|
-\| H1 \| Red / UX \| Al abrir **Artistas** apareció la pantalla de error de conexión ("¡Ups! Algo se desafinó en la señal") y un toast **"Network Error"** en inglés, mezclado con la interfaz en español. La causa probable es la lentitud del backend en Render al despertar (*cold start*). \|
-<img width="auto" height="auto" alt="10" src="https://github.com/user-attachments/assets/1e1e42c2-6dc2-4d9f-a41b-c53e23096cd2" />
-| Media \|
-\| H2 \| UX \| Mientras se cargan los datos, el **Catálogo de Álbumes** y el **Catálogo de Coleccionistas** se ven vacíos: no hay indicador de carga ni mensaje. El usuario no sabe si está cargando o si no hay datos. \| 
-<img width="auto" height="auto" alt="2" src="https://github.com/user-attachments/assets/edc0755c-41dc-4e56-8d14-5a2241827624" />
-| Media \|
-\| H3 \| UI (defecto) \| En **Asociar Álbum**, al enviar sin seleccionar, el mensaje "Por favor selecciona un álbum de la lista." **aparece duplicado**. `DropdownListWidget.showError()` pone el error en el `TextInputLayout` y además en un `TextView` aparte (`tvError`). Puede pasar lo mismo en los desplegables de Crear Álbum. \| 
-<img width="auto" height="auto" alt="16" src="https://github.com/user-attachments/assets/73fe4901-fc84-4310-9237-2339f8db0b77" />
-| Baja \|
-\| H4 \| Navegación \| En **Detalle del Artista** abierto desde el detalle de un álbum, la barra inferior marca **Inicio** como pestaña activa, aunque el usuario no está en Inicio. \| 
-<img width="auto" height="auto" alt="12" src="https://github.com/user-attachments/assets/c1ecf48b-6841-44e5-afab-3837ae811728" />
-| Baja \|
-\| H5 \| Contenido \| No cargan las imágenes de los artistas: Wikimedia responde HTTP 400 y `pm1.narvii.com` no responde (57 fallos de Glide). La app muestra un *placeholder* y no se cae. Es un problema de las URLs en los datos, no de la app. \| 
-<img width="auto" height="auto" alt="11" src="https://github.com/user-attachments/assets/4ac08226-88bd-4e80-96ba-28534342423e" />
-| Baja \|
-\| H6 \| Texto \| Plural incorrecto en el detalle de artista: "**1 Premios**". \| 
-<img width="auto" height="auto" alt="12" src="https://github.com/user-attachments/assets/f819f4ce-934f-4072-89df-a9c99444942c" />
-| Baja \|
+| # | Tipo | Descripción | Evidencia | Severidad |
+|---|---|---|---|---|
+| H1 | Red / UX | Al abrir **Artistas** apareció la pantalla de error de conexión ("¡Ups! Algo se desafinó en la señal") y un toast **"Network Error"** en inglés, mezclado con la interfaz en español. La causa probable es la lentitud del backend en Render al despertar (*cold start*). | <img width="auto" height="auto" alt="10" src="https://github.com/user-attachments/assets/1e1e42c2-6dc2-4d9f-a41b-c53e23096cd2" /> | Media |
+| H2 | UX | Mientras se cargan los datos, el **Catálogo de Álbumes** y el **Catálogo de Coleccionistas** se ven vacíos: no hay indicador de carga ni mensaje. El usuario no sabe si está cargando o si no hay datos. | <img width="auto" height="auto" alt="2" src="https://github.com/user-attachments/assets/edc0755c-41dc-4e56-8d14-5a2241827624" /> | Media |
+| H3 | UI (defecto) | En **Asociar Álbum**, al enviar sin seleccionar, el mensaje "Por favor selecciona un álbum de la lista." **aparece duplicado**. `DropdownListWidget.showError()` pone el error en el `TextInputLayout` y además en un `TextView` aparte (`tvError`). Puede pasar lo mismo en los desplegables de Crear Álbum. | <img width="auto" height="auto" alt="16" src="https://github.com/user-attachments/assets/73fe4901-fc84-4310-9237-2339f8db0b77" /> | Baja |
+| H4 | Navegación | En **Detalle del Artista** abierto desde el detalle de un álbum, la barra inferior marca **Inicio** como pestaña activa, aunque el usuario no está en Inicio. | <img width="auto" height="auto" alt="12" src="https://github.com/user-attachments/assets/f819f4ce-934f-4072-89df-a9c99444942c" /> | Baja |
+| H5 | Contenido | No cargan las imágenes de los artistas: Wikimedia responde HTTP 400 y `pm1.narvii.com` no responde (57 fallos de Glide). La app muestra un *placeholder* y no se cae. Es un problema de las URLs en los datos, no de la app. | <img width="auto" height="auto" alt="11" src="https://github.com/user-attachments/assets/4ac08226-88bd-4e80-96ba-28534342423e" /> | Baja |
+| H6 | Texto | Plural incorrecto en el detalle de artista: "**1 Premios**". | <img width="auto" height="auto" alt="12" src="https://github.com/user-attachments/assets/f819f4ce-934f-4072-89df-a9c99444942c" /> | Baja |
+ 
  
 **Logcat:** no hay excepciones de la app. Los avisos repetidos (`couldn't find view with id ... textinput_helper_text`, 405 veces) vienen de la librería Material Components y no afectan el funcionamiento.
  
 ## 6. Capturas relevantes
- 
-\| Selección de rol \| Catálogo de álbumes \| Detalle de álbum \|
-\|---\|---\|---\|
-\| <img width="auto" height="auto" alt="1" src="https://github.com/user-attachments/assets/76cc2ac1-6145-4f43-9f59-30087fc0812b" />| 
-<img width="auto" height="auto" alt="7" src="https://github.com/user-attachments/assets/0458fe23-e4db-4502-8ae9-a172ad0bd42f" />
-| <img width="auto" height="auto" alt="8" src="https://github.com/user-attachments/assets/745117e7-2c08-4245-8719-41d2f43362db" />
-|
- 
-\| Catálogo de artistas \| Detalle de artista \| Coleccionistas \|
-\|---\|---\|---\|
-\| 
-<img width="auto" height="auto" alt="11" src="https://github.com/user-attachments/assets/435ad33c-98f8-4cc1-974d-ec599dbc5c46" />
-ages/robo/robo-11.png) \| <img width="1080" height="2340" alt="12" src="https://github.com/user-attachments/assets/7f8b809e-451b-48f1-94b1-7a3fcbc2ef26" /> | <img width="1080" height="2340" alt="9" src="https://github.com/user-attachments/assets/5d6e6706-5a26-46f2-87d5-509f60afb6e1" />
- |
- 
-\| Crear álbum \| Calendario \| Asociar álbum (validación) \|
-\|---\|---\|---\|
-\| 
-<img width="1080" height="2340" alt="20" src="https://github.com/user-attachments/assets/9e284dd5-0cdf-4fda-af1b-f736bfd4e07c" />
-| <img width="1080" height="2340" alt="21" src="https://github.com/user-attachments/assets/7c58f222-b705-430b-bfe4-748d9364db84" />
-| <img width="1080" height="2340" alt="16" src="https://github.com/user-attachments/assets/a8a3e930-6611-48f1-8209-2b2ea9cafc56" />
-|
- 
-\| Catálogo vacío durante la carga (H2) \| Error de red (H1) \|
-\|---\|---\|
-\| 
-<img width="1080" height="2340" alt="2" src="https://github.com/user-attachments/assets/4b574b2a-4eb0-49f6-80a5-57d2bce9cbc7" />
-| <img width="1080" height="2340" alt="10" src="https://github.com/user-attachments/assets/40f2f5c0-fbd3-4dfd-a326-235d91004ce7" /> |
+
+| Selección de rol | Catálogo de álbumes | Detalle de álbum |
+|---|---|---|
+| <img width="auto" height="auto" alt="1" src="https://github.com/user-attachments/assets/76cc2ac1-6145-4f43-9f59-30087fc0812b" /> | <img width="auto" height="auto" alt="7" src="https://github.com/user-attachments/assets/0458fe23-e4db-4502-8ae9-a172ad0bd42f" /> | <img width="auto" height="auto" alt="8" src="https://github.com/user-attachments/assets/745117e7-2c08-4245-8719-41d2f43362db" /> |
+ 
+| Catálogo de artistas | Detalle de artista | Coleccionistas |
+|---|---|---|
+| <img width="auto" height="auto" alt="11" src="https://github.com/user-attachments/assets/435ad33c-98f8-4cc1-974d-ec599dbc5c46" /> | <img width="1080" height="2340" alt="12" src="https://github.com/user-attachments/assets/7f8b809e-451b-48f1-94b1-7a3fcbc2ef26" /> |  <img width="1080" height="2340" alt="9" src="https://github.com/user-attachments/assets/5d6e6706-5a26-46f2-87d5-509f60afb6e1" /> |
+ 
+| Crear álbum | Calendario | Asociar álbum (validación) |
+|---|---|---|
+| <img width="1080" height="2340" alt="20" src="https://github.com/user-attachments/assets/9e284dd5-0cdf-4fda-af1b-f736bfd4e07c" /> | <img width="1080" height="2340" alt="21" src="https://github.com/user-attachments/assets/7c58f222-b705-430b-bfe4-748d9364db84" /> | <img width="1080" height="2340" alt="16" src="https://github.com/user-attachments/assets/a8a3e930-6611-48f1-8209-2b2ea9cafc56" /> |
+ 
+| Catálogo vacío durante la carga (H2) | Error de red (H1) |
+|---|---|
+| <img width="1080" height="2340" alt="2" src="https://github.com/user-attachments/assets/4b574b2a-4eb0-49f6-80a5-57d2bce9cbc7" /> | <img width="1080" height="2340" alt="10" src="https://github.com/user-attachments/assets/40f2f5c0-fbd3-4dfd-a326-235d91004ce7" /> |
+
  
 
 ## 7. Conclusiones
