@@ -45,7 +45,8 @@ tail -n 20 ~/Desktop/oppo_monkey_500.txt
 
 # 4. Escenario 2: Estrés intensivo UI (2.000 eventos, throttle 50 ms, semilla 180926)
 adb shell monkey -p com.example.vinyls_jetpack_application -s 180926 --throttle 50 --pct-touch 50 --pct-motion 25 --pct-nav 15 --pct-majornav 10 -v -v 2000 > ~/Desktop/oppo_monkey_2000.txt 2>&1
-tail -n 20 ~/Desktop/oppo_monkey_2000.txt```
+tail -n 20 ~/Desktop/oppo_monkey_2000.txt
+```
 
 ---
 
