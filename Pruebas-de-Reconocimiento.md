@@ -157,15 +157,15 @@ tail -n 20 ~/Desktop/oppo_monkey_2000.txt ```
  
 | Catálogo de artistas | Detalle de artista | Coleccionistas |
 |---|---|---|
-| <img width="auto" height="auto" alt="11" src="https://github.com/user-attachments/assets/435ad33c-98f8-4cc1-974d-ec599dbc5c46" /> | <img width="1080" height="2340" alt="12" src="https://github.com/user-attachments/assets/7f8b809e-451b-48f1-94b1-7a3fcbc2ef26" /> |  <img width="1080" height="2340" alt="9" src="https://github.com/user-attachments/assets/5d6e6706-5a26-46f2-87d5-509f60afb6e1" /> |
+| <img width="auto" height="auto" alt="11" src="https://github.com/user-attachments/assets/435ad33c-98f8-4cc1-974d-ec599dbc5c46" /> | <img width="auto" height="auto" alt="12" src="https://github.com/user-attachments/assets/7f8b809e-451b-48f1-94b1-7a3fcbc2ef26" /> |  <img width="auto" height="auto" alt="9" src="https://github.com/user-attachments/assets/5d6e6706-5a26-46f2-87d5-509f60afb6e1" /> |
  
 | Crear álbum | Calendario | Asociar álbum (validación) |
 |---|---|---|
-| <img width="1080" height="2340" alt="20" src="https://github.com/user-attachments/assets/9e284dd5-0cdf-4fda-af1b-f736bfd4e07c" /> | <img width="1080" height="2340" alt="21" src="https://github.com/user-attachments/assets/7c58f222-b705-430b-bfe4-748d9364db84" /> | <img width="1080" height="2340" alt="16" src="https://github.com/user-attachments/assets/a8a3e930-6611-48f1-8209-2b2ea9cafc56" /> |
+| <img width="auto" height="auto" alt="20" src="https://github.com/user-attachments/assets/9e284dd5-0cdf-4fda-af1b-f736bfd4e07c" /> | <img width="auto" height="auto" alt="21" src="https://github.com/user-attachments/assets/7c58f222-b705-430b-bfe4-748d9364db84" /> | <img width="auto" height="auto" alt="16" src="https://github.com/user-attachments/assets/a8a3e930-6611-48f1-8209-2b2ea9cafc56" /> |
  
 | Catálogo vacío durante la carga (H2) | Error de red (H1) |
 |---|---|
-| <img width="1080" height="2340" alt="2" src="https://github.com/user-attachments/assets/4b574b2a-4eb0-49f6-80a5-57d2bce9cbc7" /> | <img width="1080" height="2340" alt="10" src="https://github.com/user-attachments/assets/40f2f5c0-fbd3-4dfd-a326-235d91004ce7" /> |
+| <img width="auto" height="auto" alt="2" src="https://github.com/user-attachments/assets/4b574b2a-4eb0-49f6-80a5-57d2bce9cbc7" /> | <img width="auto" height="auto" alt="10" src="https://github.com/user-attachments/assets/40f2f5c0-fbd3-4dfd-a326-235d91004ce7" /> |
 
  
 
