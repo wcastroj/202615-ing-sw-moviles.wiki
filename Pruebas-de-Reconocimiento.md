@@ -61,7 +61,7 @@ tail -n 20 ~/Desktop/oppo_monkey_2000.txt
 
 ### 5.2. Escenario 2 – 2.000 eventos inyectados
 
-<img width="2880" height="1800" alt="Monkey_2 000_eventos" src="https://github.com/user-attachments/assets/5bbb1627-9fa9-46c8-b656-f94cd067e042" />
+<img width="auto" height="auto" alt="Monkey_2 000_eventos" src="https://github.com/user-attachments/assets/5bbb1627-9fa9-46c8-b656-f94cd067e042" />
 
 
 * Se inyectaron los **2.000 eventos** con intervalo reducido de `50 ms` y pesos explícitos (`--pct-touch 50`, `--pct-motion 25`, `--pct-nav 15`, `--pct-majornav 10`), completando el recorrido en `39.69 s` sin caídas ni bloqueos (`// Monkey finished`).
@@ -75,7 +75,8 @@ tail -n 20 ~/Desktop/oppo_monkey_2000.txt
 1. **Estabilidad confirmada en el dispositivo físico (`OPPO CPH2639`):** La aplicación **Vinyls** (`com.example.vinyls_jetpack_application`) superó tanto la prueba estándar (`500` eventos, `100 ms`) como la prueba de estrés intensivo (`2.000` eventos, `50 ms`) con **0 *crashes* y 0 *ANRs***, sumando **2.500 eventos aleatorios inyectados** de forma exitosa.
 2. **Reproducibilidad y trazabilidad:** El uso de semillas fijas (`202615` y `180926`), el registro completo de las salidas en archivos de texto y las capturas de consola permiten auditar y repetir las pruebas de reconocimiento en futuras iteraciones del proyecto.
 
-<br>
+
 ---
 
+<br>
 # Pruebas de Reconocimiento **Monkey**
