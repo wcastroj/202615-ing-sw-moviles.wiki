@@ -47,6 +47,8 @@ tail -n 20 ~/Desktop/oppo_monkey_500.txt
 adb shell monkey -p com.example.vinyls_jetpack_application -s 180926 --throttle 50 --pct-touch 50 --pct-motion 25 --pct-nav 15 --pct-majornav 10 -v -v 2000 > ~/Desktop/oppo_monkey_2000.txt 2>&1
 tail -n 20 ~/Desktop/oppo_monkey_2000.txt
 
+---
+
 ## 5. Evidencias de ejecución y análisis técnico
 
 ### 5.1. Escenario 1 – 500 eventos inyectados
