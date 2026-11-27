@@ -1,4 +1,4 @@
-# Pruebas de Reconocimiento **Monkey**
+# **Monkey**
 
 ## 1. Objetivo de la evaluación
 
@@ -80,4 +80,4 @@ tail -n 20 ~/Desktop/oppo_monkey_2000.txt
 
 </br>
 
-# Pruebas de Reconocimiento **Ripper**
+# **Ripper**
