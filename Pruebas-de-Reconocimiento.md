@@ -78,5 +78,6 @@ tail -n 20 ~/Desktop/oppo_monkey_2000.txt
 
 ---
 
-<br>
+</br>
+
 # Pruebas de Reconocimiento **Monkey**
