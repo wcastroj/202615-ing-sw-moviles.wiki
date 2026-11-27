@@ -85,25 +85,26 @@ tail -n 20 ~/Desktop/oppo_monkey_2000.txt ```
  
 ## 1. Configuración de la ejecución
  
-\| Parámetro \| Valor \|
-\|---\|---\|
-\| Herramienta \| Firebase Test Lab – Robo test \|
-\| APK \| `Vivo_Sonika_Debug_v1.0.apk` (build debug) \|
-\| Dispositivo \| Google Pixel 5 (`redfin`), Android 11 (API 30), `en_US`, vertical \|
-\| Backend \| `https://backvynils-am1y.onrender.com/` \|
-\| Fecha \| 26/11/2026 \|
-\| Duración de la exploración \| ~5 minutos (298 s) \|
+ 
+| Parámetro | Valor |
+|---|---|
+| Herramienta | Firebase Test Lab – Robo test |
+| APK | `Vivo_Sonika_Debug_v1.0.apk` (build debug) |
+| Dispositivo | Google Pixel 5 (`redfin`), Android 11 (API 30), `en_US`, vertical |
+| Backend | `https://backvynils-am1y.onrender.com/` |
+| Fecha | 26/11/2026 |
+| Duración de la exploración | ~5 minutos (298 s) |
  
 ## 2. Resumen de resultados
  
-\| Métrica \| Valor \|
-\|---\|---\|
-\| Acciones ejecutadas \| 101 (101 exitosas, 0 fallidas) \|
-\| Pantallas (estados) distintas \| 23 \|
-\| Actividades \| 1 (`MainActivity`, navegación por fragments) \|
-\| Crashes (`FATAL EXCEPTION`) \| 0 \|
-\| ANR (App Not Responding) \| 0 \|
-\| Frames saltados (jank) reportados \| 0 \|
+| Métrica | Valor |
+|---|---|
+| Acciones ejecutadas | 101 (101 exitosas, 0 fallidas) |
+| Pantallas (estados) distintas | 23 |
+| Actividades | 1 (`MainActivity`, navegación por fragments) |
+| Crashes (`FATAL EXCEPTION`) | 0 |
+| ANR (App Not Responding) | 0 |
+| Frames saltados (jank) reportados | 0 |
  
 **Tipos de acción:** toques (`TAP`), texto (`TYPE_TEXT`), pulsación larga (`LONG_PRESS`), deslizamientos (`SWIPE`) y botón atrás del sistema (10).
  
@@ -116,21 +117,27 @@ tail -n 20 ~/Desktop/oppo_monkey_2000.txt ```
  
 ## 4. Cobertura por funcionalidad
  
-\| Funcionalidad \| ¿Alcanzada? \| Observaciones \|
-\|---\|---\|---\|
-\| Selección de rol (Visitante / Coleccionista) \| ✅ \| Entró con los dos roles. \|
-\| Catálogo de álbumes \| ✅ \| Además hizo scroll en la lista. \|
-\| Detalle de álbum \| ✅ \| "A Night at the Opera". \|
-\| Catálogo de artistas \| ✅ \| Bandas y músicos en la misma vista. \|
-\| Detalle de artista \| ✅ \| Rubén Blades, con sus álbumes relacionados. \|
-\| Catálogo de coleccionistas \| ✅ \| \|
-\| Crear álbum: formulario \| ✅ \| Llenó título y descripción, abrió los desplegables y el calendario. \|
-\| Crear álbum: guardar \| ❌ \| No tocó **Guardar** (`btnSaveAlbum`). No logró completar todos los campos obligatorios. \|
-\| Asociar álbum a artista: formulario \| ✅ \| Abrió la lista y probó enviar vacío; salió el mensaje de validación. \|
-\| Asociar álbum: asociación exitosa \| ❌ \| No llegó a la pantalla de éxito. \|
-\| Comentar álbum \| ❌ \| No tocó **Enviar comentario** (`btnSubmitComment`). \|
-\| Asociar track a álbum \| ❌ \| No tocó **Asociar track** (`btnAssociateTrack`). \|
-\| Pantalla de error de red \| ✅ \| Se mostró durante la exploración (ver H1). \|
+| Funcionalidad | ¿Alcanzada? | Observaciones |
+|---|---|---|
+| Selección de rol (Visitante / Coleccionista) | ✅ | Entró con los dos roles. |
+| Catálogo de álbumes | ✅ | Además hizo scroll en la lista. |
+| Detalle de álbum | ✅ | "A Night at the Opera". |
+| Catálogo de artistas | ✅ | Bandas y músicos en la misma vista. |
+| Detalle de artista | ✅ | Rubén Blades, con sus álbumes relacionados. |
+| Catálogo de coleccionistas | ✅ | |
+| Crear álbum: formulario | ✅ | Llenó título y descripción, abrió los desplegables y el calendario. |
+| Crear álbum: guardar | ❌ | No tocó **Guardar** (`btnSaveAlbum`). No logró completar todos los campos obligatorios. |
+| Asociar álbum a artista: formulario | ✅ | Abrió la lista y probó enviar vacío; salió el mensaje de validación. |
+| Asociar álbum: asociación exitosa | ❌ | No llegó a la pantalla de éxito. |
+| Comentar álbum | ❌ | No tocó **Enviar comentario** (`btnSubmitComment`). |
+| Asociar track a álbum | ❌ | No tocó **Asociar track** (`btnAssociateTrack`). |
+| Pantalla de error de red | ✅ | Se mostró durante la exploración (ver H1). |
+
+ 
+
+<!--EndFragment-->
+</body>
+</html>
  
 **Cobertura funcional aproximada:** 9 de 13 flujos alcanzados. Los que faltan son flujos de escritura que necesitan datos válidos en varios campos. Robo escribe texto aleatorio, así que rara vez completa formularios con validaciones.
  
