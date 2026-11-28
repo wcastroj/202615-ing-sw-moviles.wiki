@@ -4,7 +4,7 @@ Para este sprint abordamos las siguientes historias de usuario para los usuarios
 - [HU05 Crear un álbum](HU05)
 - [HU06 Asociar tracks con un álbum](HU06)
 - [HU08 Agregar un álbum a un artista](HU08)
-- [HU09 Consultar el listado de coleccionistas](HU09). Esta historia de usuario es un plus/adicional al MVP.
+- [HU09 Consultar el listado de coleccionistas](HU09). ✨ Esta historia de usuario es un plus/adicional al MVP.
 
 Con base en el alcance mencionado, a continuación se muestran los artefactos implementados para esta iteración en detalle.
 
