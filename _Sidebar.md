@@ -1,5 +1,7 @@
 ## [Ir a Home](Home)
 
+---
+
 ### [Inception](Inception)
 - [Backlog](Backlog)
 
@@ -11,6 +13,7 @@
 
 - [Prototipo digital](Prototipo-digital)
 
+---
 
 ### [Sprint 1](Sprint-1)
 
@@ -21,6 +24,8 @@
 - [Reuniones de equipo sprint1](Reuniones-de-equipo-sp1)
 
 - [Retrospectiva Inception](retrospectiva-inception)
+
+---
 
 ### [Sprint 2](Sprint-2)
 
@@ -41,6 +46,8 @@
 - [ Retrospectiva Sprint 1](Retrospectiva-Sprint1)
 
 - [Perfilamiento de la app](Perfilamiento)
+
+---
 
 ### [Sprint 3](Sprint-3)
 
