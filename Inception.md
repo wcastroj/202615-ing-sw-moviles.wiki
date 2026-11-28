@@ -1,3 +1,7 @@
+# Inception
+
+Este sprint kick-off expone cómo se va a desarrollar el MVP de la aplicación, las reglas del equipo y el prototipo digital.
+
 ## Backlog
 
 [Ir a Backlog](Backlog)
