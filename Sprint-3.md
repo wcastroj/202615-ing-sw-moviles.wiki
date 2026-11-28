@@ -29,7 +29,7 @@ Con base en el alcance mencionado, a continuación se muestran los artefactos im
 
 ### Micro optimizaciones
 
-[Ir a Micro optimizaciones](optimizaciones-sp3)
+[Ir a Micro optimizaciones](Micro‐optimizaciones-Sprint-3)
 
 ### Perfilamiento de la app
 
