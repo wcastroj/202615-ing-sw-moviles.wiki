@@ -61,9 +61,7 @@
 
 - [Perfilamiento de la app](reporte)
 
-- [Buenas prácticas](buenas-practicas)
-
-- [Reporte análisis de accesibilidad](reporte-accesibilidad)
+- [Análisis de accesibilidad](Análisis-de-accesibilidad-‐-Sprint-3)
 
 - [Pruebas de Reconocimiento](Pruebas-de-Reconocimiento)
 
