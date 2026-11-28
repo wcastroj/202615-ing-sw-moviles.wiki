@@ -1,6 +1,6 @@
 ## Sprint 3 Resumen
 
-Para este Sprint abordamos las siguientes historias de usuario para los usuarios Visitante y Coleccionista:
+Para este sprint abordamos las siguientes historias de usuario para los usuarios Visitante y Coleccionista:
 - [HU05 Crear un álbum](HU05)
 - [HU06 Asociar tracks con un álbum](HU06)
 - [HU08 Agregar un álbum a un artista](HU08)
