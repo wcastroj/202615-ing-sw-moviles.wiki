@@ -1,4 +1,4 @@
-# Reporte de Análisis de Accesibilidad
+# Análisis de Accesibilidad
 
 **Herramienta:** Google Accessibility Scanner (Accessibility Testing Framework)  
 
