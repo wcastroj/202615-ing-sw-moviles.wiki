@@ -43,6 +43,10 @@ Con base en el alcance mencionado, a continuación se muestran los artefactos im
 
 [Ir a retrospectiva del sprint 2](Retrospectiva-Sprint2)
 
+### Buenas prácticas
+
+[Ir a buenas prácticas](Buenas-prácticas-sprint-3)
+
 ### Perfilamiento de la app
 
 [Ir a Perfilamiento de la app](reporte)
