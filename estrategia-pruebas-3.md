@@ -20,6 +20,16 @@ En el siguiente link podrá descargar el inventario de la estrategia de pruebas 
 
 [Script Comment Album Unitarias](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/ui/widgets/AddCommentWidgetTest.kt)
 
+[Script Associate Track Unitarias](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/test/java/com/example/vinyls_application/viewmodels/AssociateTrackViewModelTest.kt)
+
+[Script Album Create Unitarias](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/test/java/com/example/vinyls_application/viewmodels/AlbumCreateViewModelTest.kt)
+
+[Script Album Create Unitarias 2](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/test/java/com/example/vinyls_application/utils/AlbumFormValidatorTest.kt)
+
+[Script Associate Album Unitarias](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/test/java/com/example/vinyls_application/viewmodels/AssociateAlbumViewModelTest.kt)
+
+[Script Collector Unitarias](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/test/java/com/example/vinyls_application/viewmodels/CollectorViewModelTest.kt)
+
 [Script Album Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/AlbumRepositoryTest.kt)
 
 [Script Album Detail Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/AlbumDetailRepositoryTest.kt)
@@ -29,6 +39,14 @@ En el siguiente link podrá descargar el inventario de la estrategia de pruebas 
 [Script Peformer Detail Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/PerformerDetailRepositoryTest.kt)
 
 [Script Comment Album Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/test/java/com/example/vinyls_application/repositories/AlbumCommentRepositoryTest.kt)
+
+[Script Associate Track Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/test/java/com/example/vinyls_application/repositories/TrackRepositoryTest.kt)
+
+[Script Album Create Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/test/java/com/example/vinyls_application/repositories/AlbumCreateRepositoryTest.kt)
+
+[Script Associate Album Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/test/java/com/example/vinyls_application/repositories/AssociateAlbumIntegrationTest.kt)
+
+[Script Collector Integracion](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/test/java/com/example/vinyls_application/repositories/CollectorRepositoryTest.kt)
 
 
 [Script Album Detail E2E](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/androidTest/java/com/example/vinyls_application/e2e/AlbumDetailE2ETest.kt)
@@ -40,6 +58,15 @@ En el siguiente link podrá descargar el inventario de la estrategia de pruebas 
 [Script Performer Detail E2E](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/androidTest/java/com/example/vinyls_application/e2e/PerformerDetailTest.kt)
 
 [Script Album Comment E2E](https://github.com/wcastroj/202615-ing-sw-moviles/blob/develop/app/src/androidTest/java/com/example/vinyls_application/e2e/AlbumCommentE2ETest.kt)
+
+[Script Associate Track E2E](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/androidTest/java/com/example/vinyls_application/e2e/AssociateTrackE2ETest.kt)
+
+[Script Album Create E2E](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/androidTest/java/com/example/vinyls_application/e2e/AlbumCreateE2ETest.kt)
+
+[Script Associate Album E2E](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/androidTest/java/com/example/vinyls_application/e2e/AssociateAlbumE2ETest.kt)
+
+[Script Collector E2E](https://github.com/wcastroj/202615-ing-sw-moviles/blob/main/app/src/androidTest/java/com/example/vinyls_application/e2e/CollectorListTest.kt)
+
 
 
 ## Reportes de defectos
