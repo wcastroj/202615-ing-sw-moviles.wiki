@@ -1,6 +1,6 @@
 # Sprint 1
 
-Para este Sprint abordamos las siguientes historias de usuario enfocadas en el usuario Visitante:
+Este Sprint abordamos las siguientes historias de usuario enfocadas en el usuario Visitante:
 - [HU01 Consultar catálogo de álbumes](HU01)
 - [HU02 Consultar la información detallada de un álbum](HU02)
 
