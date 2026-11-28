@@ -10,7 +10,7 @@
 
 [Ir a Reflexión de la estimación de la iteración 2](reflexion-sp2)
 
-### Velocidad iteración 1
+### Velocidad iteración 2
 
 [Ir a Velocidad iteración 2](velocidad-sp2)
 
