@@ -137,6 +137,6 @@ Memoria total al terminar el paso principal de cada historia de usuario:
 
 Cada reporte incluye el consumo de recursos por historia de usuario, el análisis de objetos creados y las capturas del Profiler.
 
-- [moto g54 · versión final](https://github.com/user-attachments/files/35556694/Perfilamiento.moto.g54.Entrega.3.pdf)]
-- [Samsung Galaxy A24 · versión final](https://github.com/user-attachments/files/35556697/Perfilamiento.Samsung.Galaxy.A24.Entrega.3.pdf))
+- [moto g54 · versión final](https://github.com/user-attachments/files/35556694/Perfilamiento.moto.g54.Entrega.3.pdf)
+- [Samsung Galaxy A24 · versión final](https://github.com/user-attachments/files/35556697/Perfilamiento.Samsung.Galaxy.A24.Entrega.3.pdf)
 - [moto g15 · versión final](https://github.com/user-attachments/files/35556687/Perfilamiento.moto.g15.Entrega.3.pdf)
