@@ -13,7 +13,7 @@ Aquí se consolidan los diferentes modelos de arquitectura empleados para los 3 
 Los siguientes diagramas representan una arquitectura MVVM estructurada y desacoplada, donde la capa de presentación (UI, con Fragments y widgets personalizados) observa reactivamente el estado expuesto mediante LiveData por los ViewModels, separando la vista del ciclo de vida y la lógica de negocio. Los ViewModels delegan la obtención y mutación de datos al patrón Repository (para este sprint PerformerRepository), el cual actúa como fuente única de verdad y abstrae la procedencia de la información. Por su parte, el repositorio interactúa con el Service Adapter (NetworkServiceAdapter), un Singleton sobre Volley que centraliza las peticiones HTTP REST hacia los endpoints del backend y transforma las respuestas JSON en Models de dominio fuertemente tipados (Album, Performer, Comment). Finalmente, la vinculación visual incorpora Adapters basados en RecyclerView desacoplados como RelatedAlbumsAdapter garantizando un reciclaje eficiente de vistas para la navegación y presentación fluida de colecciones.
 
 > [!WARNING]
-> Estos diagramas se encuentran acotados a cada historia de usuario, por lo que si se contempla una clase abstraída (solamente con su nombre), puede revisar en detalle su implementación en [los diagramas del sprint anterior](diseno-sistema).
+> Estos diagramas se encuentran acotados a cada historia de usuario, por lo que si se contempla una clase abstraída (solamente con su nombre), puede revisar en detalle su implementación en los diagramas de los sprint anteriores, [Sprint 1](diseno-sistema) y [Sprint 2](diseno-sistema-s2).
 
 ### Login
 
