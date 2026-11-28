@@ -35,6 +35,10 @@ Con base en el alcance mencionado, a continuación se muestran los artefactos im
 
 [Ir a Perfilamiento de la app](reporte)
 
+### Optimización y reducción del consumo de memoria
+
+[Ir Optimización de memoria](Optimización-y-reducción-del-consumo-de-memoria)
+
 ### Buenas prácticas
 
 [Ir a Buenas prácticas](buenas-practicas)
