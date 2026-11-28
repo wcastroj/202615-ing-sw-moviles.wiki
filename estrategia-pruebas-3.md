@@ -129,5 +129,7 @@ El análisis de desempeño se realizó con el Android Studio Profiler sobre toda
 
 ### Pruebas de Reconocimiento
 
+Las pruebas de reconocimiento se ejecutaron sobre la aplicación para explorar sus pantallas y flujos principales sin un guion predefinido, con el fin de detectar errores, cierres inesperados o comportamientos anómalos. Los resultados obtenidos, junto con las evidencias de cada ejecución, se pueden consultar en el siguiente enlace: [Pruebas de Reconocimiento](Pruebas-de-Reconocimiento)
+
 
 
