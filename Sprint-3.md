@@ -31,18 +31,22 @@ Con base en el alcance mencionado, a continuación se muestran los artefactos im
 
 [Ir a Micro optimizaciones](Micro‐optimizaciones-Sprint-3)
 
-### Perfilamiento de la app
-
-[Ir a Perfilamiento de la app](reporte)
-
 ### Optimización y reducción del consumo de memoria
 
 [Ir Optimización de memoria](Optimización-y-reducción-del-consumo-de-memoria-‐-Sprint-3)
 
-### Buenas prácticas
+### Reuniones del sprint 3
 
-[Ir a Buenas prácticas](buenas-practicas)
+[Ir a reuniones del sprint 3](reuniones-sprint3)
 
-### Reporte análisis de accesibilidad
+### Retrospectiva del sprint 2
 
-[Ir a Reporte análisis de accesibilidad](reporte-accesibilidad)
+[Ir a retrospectiva del sprint 2](Retrospectiva-Sprint2)
+
+### Perfilamiento de la app
+
+[Ir a Perfilamiento de la app](reporte)
+
+### Análisis de accesibilidad
+
+[Ir a análisis de accesibilidad](reporte-accesibilidad)
