@@ -5,7 +5,8 @@
 En el siguiente link podrá descargar el inventario de la estrategia de pruebas del sprint 1 y 2:
 
 
-[Estrategia de Pruebas para Sprint 1 a Sprint 3 (HU01–HU09).pdf](https://github.com/user-attachments/files/35252911/Estrategia.de.Pruebas.para.Sprint.1.a.Sprint.3.HU01.HU09.pdf)
+
+[Estrategia de Pruebas para Sprint 1 a Sprint 3 (HU01–HU09).pdf](https://github.com/user-attachments/files/35557202/Estrategia.de.Pruebas.para.Sprint.1.a.Sprint.3.HU01.HU09.pdf)
 
 
 ## Scripts / Casos de prueba en Espresso implementados
@@ -125,6 +126,8 @@ En el siguiente enlace se encuentran los videos de las pruebas manuales de acuer
 ### Análisis de desempeño 
 
 El análisis de desempeño se realizó con el Android Studio Profiler sobre todas las historias de usuario de la aplicación (HU01 a HU09). Se perfiló la versión final de la aplicación en tres dispositivos físicos de distinta gama: Motorola moto g54 5G (8 GB RAM, Android 15), Samsung Galaxy A24 (4 GB RAM, Android 16) y Motorola moto g15 (4 GB RAM, Android 15), usando el backend desplegado en Render. En cada dispositivo se ejecutó el mismo recorrido completo por la aplicación (catálogo y detalle de álbumes, comentarios, creación de álbumes, asociación de canciones, artistas, asociación de álbumes a artistas y coleccionistas), registrando el uso de CPU, memoria e hilos mediante Live Telemetry y los objetos creados mediante Java/Kotlin Allocations. Los resultados detallados de cada medición se pueden consultar en el siguiente enlace: [Perfilamiento de la app](Perfilamiento-2)
+
+### Pruebas de Reconocimiento
 
 
 
