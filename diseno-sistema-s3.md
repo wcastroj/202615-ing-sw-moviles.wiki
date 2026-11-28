@@ -43,6 +43,8 @@ Los siguientes diagramas representan una arquitectura MVVM estructurada y desaco
 
 <img width="auto" height="auto" alt="Modelo GUI HU03-HU04" src="https://github.com/user-attachments/assets/b8e2a87c-895e-42a7-bf5c-d3f7a21648bc" />
 
+<img width="auto" height="auto" alt="Modelo GUI HU05-HU09" src="https://github.com/user-attachments/assets/47ac5639-4898-4642-b2c8-355d6d5d5726" />
+
 
 ## Diagrama de componentes
 
