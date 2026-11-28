@@ -27,6 +27,10 @@ Con base en el alcance mencionado, a continuación se muestran los artefactos im
 
 [Ir a Velocidad iteración 2](velocidad-sp2)
 
+### Buenas prácticas
+
+[Ir a buenas prácticas](Buenas-prácticas-sprint-3)
+
 ### Micro optimizaciones
 
 [Ir a Micro optimizaciones](Micro‐optimizaciones-Sprint-3)
@@ -42,10 +46,6 @@ Con base en el alcance mencionado, a continuación se muestran los artefactos im
 ### Retrospectiva del sprint 2
 
 [Ir a retrospectiva del sprint 2](Retrospectiva-Sprint2)
-
-### Buenas prácticas
-
-[Ir a buenas prácticas](Buenas-prácticas-sprint-3)
 
 ### Perfilamiento de la app
 
