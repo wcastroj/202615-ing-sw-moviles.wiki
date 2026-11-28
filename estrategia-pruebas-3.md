@@ -5,8 +5,8 @@
 En el siguiente link podrá descargar el inventario de la estrategia de pruebas del sprint 1 y 2:
 
 
+[Estrategia de Pruebas para Sprint 1 a Sprint 3 (HU01–HU09).pdf](https://github.com/user-attachments/files/35557930/Estrategia.de.Pruebas.para.Sprint.1.a.Sprint.3.HU01.HU09.pdf)
 
-[Estrategia de Pruebas para Sprint 1 a Sprint 3 (HU01–HU09).pdf](https://github.com/user-attachments/files/35557202/Estrategia.de.Pruebas.para.Sprint.1.a.Sprint.3.HU01.HU09.pdf)
 
 
 ## Scripts / Casos de prueba en Espresso implementados
