@@ -8,10 +8,10 @@ A lo largo de la auditoría se evaluaron **3 paquetes** generados con Google Acc
 
 | Iteración | Archivo analizado | Pantallas | Pantallas en `No suggestions` | Total de hallazgos | Variación vs. base | Reporte completo |
 |---|---|---:|---:|---:|---:|---:|
-| **Escaneo 1 (Línea base)** | `Escaneo 1` | 25 | 0 | **260** | — | [Descargar reporte `Escaneo.1.de.accesibilidad.zip`](/wcastroj/202615-ing-sw-moviles/releases/tag/3.0.0) |
-| **Escaneo 2** | `Escaneo 2` | 20 | 3 (`1`, `10`, `17`) | **88** | **−66.2%** | [Descargar reporte `Escaneo.2.de.accesibilidad.zip`](/wcastroj/202615-ing-sw-moviles/releases/tag/3.0.0) | 
-| **Escaneo 3** | `Escaneo 3` | 24 | 5 (`1`, `13`, `15`, `16`, `17`) | **92** | **−64.6%** | [Descargar reporte `Escaneo.3.de.accesibilidad.zip`](/wcastroj/202615-ing-sw-moviles/releases/tag/3.0.0/download/3.0.0) |
-| **Escaneo 4** | `Escaneo 4` | 14 | 5 | **69** | **73.5%** | [Descargar reporte `Escaneo.4.de.accesibilidad.zip`](/wcastroj/202615-ing-sw-moviles/releases/tag/3.0.0/download/3.0.0) |
+| **Escaneo 1 (Línea base)** | `Escaneo 1` | 25 | 0 | **260** | — | [`Escaneo.1.de.accesibilidad.zip`](/wcastroj/202615-ing-sw-moviles/releases/tag/3.0.0) |
+| **Escaneo 2** | `Escaneo 2` | 20 | 3 (`1`, `10`, `17`) | **88** | **−66.2%** | [`Escaneo.2.de.accesibilidad.zip`](/wcastroj/202615-ing-sw-moviles/releases/tag/3.0.0) | 
+| **Escaneo 3** | `Escaneo 3` | 24 | 5 (`1`, `13`, `15`, `16`, `17`) | **92** | **−64.6%** | [`Escaneo.3.de.accesibilidad.zip`](/wcastroj/202615-ing-sw-moviles/releases/tag/3.0.0/download/3.0.0) |
+| **Escaneo 4** | `Escaneo 4` | 14 | 5 | **69** | **73.5%** | [`Escaneo.4.de.accesibilidad.zip`](/wcastroj/202615-ing-sw-moviles/releases/tag/3.0.0/download/3.0.0) |
 
 > [!NOTE]
 > Aunque el conteo nominal pasó de **88** (Barrido 2) a **92** (Barrido 3), en el Barrido 3 se escanearon **4 pantallas adicionales** (24 vs. 20), aumentaron las pantallas sin hallazgos de 3 a **5**, y desaparecieron por completo los errores reales de contraste en formularios, mensajes de errores, contadores y ripple de navegación.
