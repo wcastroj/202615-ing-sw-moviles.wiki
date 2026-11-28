@@ -2,7 +2,7 @@
 
 **Herramienta:** Google Accessibility Scanner (Accessibility Testing Framework)  
 
-## Resumen Ejecutivo y Trazabilidad de los 4 Barridos
+## Resumen Ejecutivo y Trazabilidad de los 4 Escaneos
 
 A lo largo de la auditoría se evaluaron **3 paquetes** generados con Google Accessibility Scanner, correspondientes a **3 barridos distintos** realizados después de cada mitigación de hallazgos de accesibilidad.
 
