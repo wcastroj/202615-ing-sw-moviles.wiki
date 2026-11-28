@@ -1,7 +1,5 @@
 ## [Ir a Home](Home)
 
----
-
 ### [Inception](Inception)
 - [Backlog](Backlog)
 
