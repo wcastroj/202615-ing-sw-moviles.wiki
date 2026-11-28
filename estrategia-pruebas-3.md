@@ -103,7 +103,7 @@ Reporte E2E – Nexus 6, Android 5.0 (API 21) [android5_api21](https://uniandes-
 Reporte E2E - Nexus 5 API 22 [android5_api22](https://uniandes-my.sharepoint.com/:f:/g/personal/f_quirogac_uniandes_edu_co/IgAObWGuBiIOSKk1yjpZkenJAZXSDlgQiDg0KW4bb9ZbTmY?e=Fh1OMD)
 
 > [!NOTE]
-> Tambien en el siguiente link se puede descarga los archivos zip para descargar
+> En el siguiente link pueden descargar los reportes completos
 > 
 > [Nexus 5 Api 22.zip](https://github.com/user-attachments/files/35556242/Nexus.5.Api.22.zip)
 >
