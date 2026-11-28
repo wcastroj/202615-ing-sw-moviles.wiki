@@ -51,6 +51,8 @@
 
 - [ Velocidad iteración 2](velocidad-sp2)
 
+- [Buenas prácticas](Buenas-prácticas-sprint-3)
+
 - [ Micro optimizaciones](Micro‐optimizaciones-Sprint-3)
 
 - [ Optimización del consumo de memoria](Optimización-y-reducción-del-consumo-de-memoria-‐-Sprint-3)
