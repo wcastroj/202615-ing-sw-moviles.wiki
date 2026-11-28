@@ -90,6 +90,8 @@ Reporte E2E - Nexus 5 API 22 [android5_api22](https://uniandes-my.sharepoint.com
 ### Pruebas manuales
 En el siguiente enlace se encuentran los videos de las pruebas manuales de acuerdo con la estrategia de pruebas, sus casos ejecutados y la evidencia correspondiente.
 
+[Ir a las grabaciones](https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgBfk2ecIczCTJZ7-PFkiAfhAfVxn6gDweowU7Ac-wBtdnY?e=HpWeTW)
+
 ### Análisis de desempeño 
 
 El análisis de desempeño se realizó con el Android Studio Profiler sobre todas las historias de usuario de la aplicación (HU01 a HU09). Se perfiló la versión final de la aplicación en tres dispositivos físicos de distinta gama: Motorola moto g54 5G (8 GB RAM, Android 15), Samsung Galaxy A24 (4 GB RAM, Android 16) y Motorola moto g15 (4 GB RAM, Android 15), usando el backend desplegado en Render. En cada dispositivo se ejecutó el mismo recorrido completo por la aplicación (catálogo y detalle de álbumes, comentarios, creación de álbumes, asociación de canciones, artistas, asociación de álbumes a artistas y coleccionistas), registrando el uso de CPU, memoria e hilos mediante Live Telemetry y los objetos creados mediante Java/Kotlin Allocations. Los resultados detallados de cada medición se pueden consultar en el siguiente enlace: [Perfilamiento de la app](Perfilamiento-2)
