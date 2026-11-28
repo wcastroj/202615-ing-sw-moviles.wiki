@@ -37,7 +37,7 @@ Con base en el alcance mencionado, a continuación se muestran los artefactos im
 
 ### Optimización y reducción del consumo de memoria
 
-[Ir Optimización de memoria](Optimización-y-reducción-del-consumo-de-memoria)
+[Ir Optimización de memoria](Optimización-y-reducción-del-consumo-de-memoria-‐-Sprint-3)
 
 ### Buenas prácticas
 
