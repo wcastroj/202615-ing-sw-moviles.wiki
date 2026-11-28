@@ -45,15 +45,26 @@
 ### [Sprint 3](Sprint-3)
 
 - [Estrategia de pruebas](estrategia-pruebas-3)
+
 - [Diseño arquitectónico del sistema](diseno-sistema-s3)
+
 - [Reflexión de la estimación de la iteración 2](reflexion-sp2)
+
 - [Velocidad iteración 2](velocidad-sp2)
+
 - [Buenas prácticas](Buenas-prácticas-sprint-3)
+
 - [Micro optimizaciones](Micro‐optimizaciones-Sprint-3)
+
 - [Optimización del consumo de memoria](Optimización-y-reducción-del-consumo-de-memoria-‐-Sprint-3)
+
 - [Reuniones de equipo Sprint 3](reuniones-sprint3)
+
 - [Retrospectiva Sprint 2](Retrospectiva-Sprint2)
+
 - [Perfilamiento de la app](reporte)
+
 - [Análisis de accesibilidad](Análisis-de-accesibilidad-‐-Sprint-3)
+
 - [Pruebas de Reconocimiento](Pruebas-de-Reconocimiento)
 
