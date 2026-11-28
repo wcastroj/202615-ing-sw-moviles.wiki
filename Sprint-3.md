@@ -49,4 +49,4 @@ Con base en el alcance mencionado, a continuación se muestran los artefactos im
 
 ### Análisis de accesibilidad
 
-[Ir a análisis de accesibilidad](reporte-accesibilidad)
+[Ir a análisis de accesibilidad](Análisis-de-accesibilidad-‐-Sprint-3)
