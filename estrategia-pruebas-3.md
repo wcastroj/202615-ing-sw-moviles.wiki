@@ -1,4 +1,4 @@
-# Estrategia de pruebas
+## Estrategia de pruebas
 
 ## Inventario
 
@@ -91,6 +91,9 @@ Reporte E2E - Nexus 5 API 22 [android5_api22](https://uniandes-my.sharepoint.com
 En el siguiente enlace se encuentran los videos de las pruebas manuales de acuerdo con la estrategia de pruebas, sus casos ejecutados y la evidencia correspondiente.
 
 [Ir a las grabaciones](https://uniandes-my.sharepoint.com/:f:/g/personal/w_castroj_uniandes_edu_co/IgBfk2ecIczCTJZ7-PFkiAfhAfVxn6gDweowU7Ac-wBtdnY?e=HpWeTW)
+
+> [!NOTE]
+> Estas pruebas se realizaron en un dispositivo físico Xiaomi POCO X6 5G - Android v15 AQ3A.240912.001 - 8GB RAM.
 
 ### Análisis de desempeño 
 
