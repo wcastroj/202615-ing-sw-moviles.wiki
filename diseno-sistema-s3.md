@@ -4,34 +4,36 @@ Aquí se consolidan los diferentes modelos de arquitectura empleados para los 3 
 
 ## Diagrama de contexto
 
-<img width="auto" height="auto" alt="Modelo de contexto Login-HU03-HU04-HU07" src="https://github.com/user-attachments/assets/d1b0062d-9884-452e-b922-8d25d2c5a634" />
+<img width="auto" height="auto" alt="Modelo de contexto HU05-HU06-HU08-HU09 drawio" src="https://github.com/user-attachments/assets/dbe18d8c-9079-4e10-8ad8-483fde97b1c3" />
 
 ---
 
 ## Diagrama de clases
 
-Los siguientes diagramas representan una arquitectura MVVM estructurada y desacoplada, donde la capa de presentación (UI, con Fragments y widgets personalizados) observa reactivamente el estado expuesto mediante LiveData por los ViewModels, separando la vista del ciclo de vida y la lógica de negocio. Los ViewModels delegan la obtención y mutación de datos al patrón Repository (para este sprint PerformerRepository), el cual actúa como fuente única de verdad y abstrae la procedencia de la información. Por su parte, el repositorio interactúa con el Service Adapter (NetworkServiceAdapter), un Singleton sobre Volley que centraliza las peticiones HTTP REST hacia los endpoints del backend y transforma las respuestas JSON en Models de dominio fuertemente tipados (Album, Performer, Comment). Finalmente, la vinculación visual incorpora Adapters basados en RecyclerView desacoplados como RelatedAlbumsAdapter garantizando un reciclaje eficiente de vistas para la navegación y presentación fluida de colecciones.
+Los siguientes diagramas representan una arquitectura MVVM estructurada y desacoplada, donde la capa de presentación (UI, con Fragments y widgets personalizados) observa reactivamente el estado expuesto mediante LiveData por los ViewModels, separando la vista del ciclo de vida y la lógica de negocio. Los ViewModels delegan la obtención y mutación de datos al patrón Repository, el cual actúa como fuente única de verdad y abstrae la procedencia de la información. Por su parte, el repositorio interactúa con el Service Adapter (NetworkServiceAdapter), un Singleton sobre Volley que centraliza las peticiones HTTP REST hacia los endpoints del backend y transforma las respuestas JSON en Models de dominio fuertemente tipados. Finalmente, la vinculación visual incorpora Adapters basados en RecyclerView desacoplados garantizando un reciclaje eficiente de vistas para la navegación y presentación fluida de colecciones.
 
 > [!WARNING]
 > Estos diagramas se encuentran acotados a cada historia de usuario, por lo que si se contempla una clase abstraída (solamente con su nombre), puede revisar en detalle su implementación en los diagramas de los sprint anteriores, [Sprint 1](diseno-sistema) y [Sprint 2](diseno-sistema-s2).
 
-### Login
+### HU05
 
-<img width="auto" height="auto" alt="Diagrama de clases Login" src="https://github.com/user-attachments/assets/6c4ead39-493f-46c8-a64b-2ad862b3baa9" />
-
-### HU03
-
-<img width="auto" height="auto" alt="Diagrama de clases HU03" src="https://github.com/user-attachments/assets/a3fb7c04-b1b0-4f59-9f59-c7ca087f8300" />
+<img width="auto" height="auto" alt="Diagrama de clases HU05" src="https://github.com/user-attachments/assets/f4418bf3-1333-4e71-bc70-d88f1e6c7ddd" />
 
 
-### HU04
+### HU06
 
-<img width="auto" height="auto" alt="Diagrama de clases HU04" src="https://github.com/user-attachments/assets/cf7ba9cd-9a9d-4ea7-ad89-640d29b10229" />
+<img width="auto" height="auto" alt="Diagrama de clases HU06" src="https://github.com/user-attachments/assets/3813ea69-d89f-4ea2-a55d-648ae3ad8776" />
 
 
-### HU07
+### HU08
+<img width="auto" height="auto" alt="Diagrama de clases HU08" src="https://github.com/user-attachments/assets/f82f06e4-28d7-4314-8b02-20ba9903cb65" />
 
-<img width="auto" height="auto" alt="Diagrama de clases HU07" src="https://github.com/user-attachments/assets/4090d1bb-d300-4158-a3ad-c17549e01acd" />
+
+
+### HU09
+
+<img width="auto" height="auto" alt="Diagrama de clases HU09" src="https://github.com/user-attachments/assets/d804c521-6e7c-44ad-9f5c-03b396a257c2" />
+
 
 ---
 
@@ -45,7 +47,6 @@ Los siguientes diagramas representan una arquitectura MVVM estructurada y desaco
 ## Diagrama de componentes
 
 <img width="auto" height="auto" alt="Diagrama componentes" src="https://github.com/user-attachments/assets/a3d97787-cb91-4e18-b522-728ea8eec2ae" />
-
 
 
 ## Diagrama de paquetes
