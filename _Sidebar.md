@@ -67,7 +67,7 @@
 
 - [Retrospectiva Sprint 2](Retrospectiva-Sprint2)
 
-- [Perfilamiento de la app](reporte)
+- [Perfilamiento de la app](Perfilamiento-2)
 
 - [Análisis de accesibilidad](Análisis-de-accesibilidad-‐-Sprint-3)
 
